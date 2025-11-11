@@ -1,0 +1,16 @@
+# AWS Bedrock Dependencies (for Claude chatbot)
+boto3>=1.34.0
+botocore>=1.34.0
+
+# Database Dependencies
+asyncpg>=0.29.0  # For async operations (vector search)
+psycopg2-binary>=2.9.0  # For sync operations (transaction/listing queries)
+
+# Local Embeddings (FREE - no AWS needed!)
+sentence-transformers>=2.2.0
+torch>=2.0.0
+
+# Streamlit UI
+streamlit>=1.28.0
+
+# Vector Database (pgvector installed in Postgres)

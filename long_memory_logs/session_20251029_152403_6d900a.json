@@ -1,0 +1,19 @@
+{
+  "session_id": "session_20251029_152403_6d900a",
+  "created_at": "2025-10-29T15:24:23.937700",
+  "updated_at": "2025-10-29T15:24:23.937700",
+  "turn_count": 1,
+  "history": [
+    {
+      "timestamp": "2025-10-29T15:24:23.937700",
+      "user": "hdbs in yishun",
+      "assistant": "I apologize, but I don't have any specific data on HDB flats in Yishun in my current database. Without access to actual transaction data, I can't provide accurate information about prices, recent sales, or trends for HDBs in that area.\n\nFor the most up-to-date and accurate information on HDB flats in Yishun, I recommend checking the official HDB website or contacting HDB directly. They would have the most current and comprehensive data on public housing transactions in Yishun and other areas of Singapore.",
+      "metadata": {
+        "projects_found": 0,
+        "transactions": 0,
+        "listings": 0,
+        "project_ids": []
+      }
+    }
+  ]
+}

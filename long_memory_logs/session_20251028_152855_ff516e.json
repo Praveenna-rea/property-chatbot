@@ -1,0 +1,17 @@
+{
+  "session_id": "session_20251028_152855_ff516e",
+  "created_at": "2025-10-28T15:29:02.538840",
+  "updated_at": "2025-10-28T15:29:02.538840",
+  "turn_count": 1,
+  "history": [
+    {
+      "timestamp": "2025-10-28T15:29:02.538840",
+      "user": "condos in punggol",
+      "assistant": "No condo properties found in punggol. The database may not have data for this area, or the location name might be spelled differently.",
+      "metadata": {
+        "projects_found": 0,
+        "no_results": true
+      }
+    }
+  ]
+}

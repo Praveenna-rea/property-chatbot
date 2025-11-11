@@ -1,0 +1,2392 @@
+{
+  "session_id": "session_20251106_175408_915673",
+  "created_at": "2025-11-06T17:54:17.000861",
+  "updated_at": "2025-11-06T18:04:23.708368",
+  "turn_count": 100,
+  "history": [
+    {
+      "timestamp": "2025-11-06T17:54:17.000861",
+      "user": "Show me transactions for corner units in Marina One",
+      "assistant": "Error generating response: Parameter validation failed:\nInvalid type for parameter modelId, value: <utils.hybrid_search.HybridSearch object at 0x000002125974F980>, type: <class 'utils.hybrid_search.HybridSearch'>, valid types: <class 'str'>",
+      "metadata": {
+        "projects_found": 5,
+        "transactions": 45,
+        "listings": 60,
+        "project_ids": [
+          "ce8b864f16459f7130fc9e1564f7de10",
+          "7d3b196222008a8175eb89e1b02ec3bc",
+          "a182ddf70fc28732be720bb40bbe90d1",
+          "416451efcef3135a4a000fcbe0cbd759",
+          "4b2c96c6235691445a5ebcffc7d1fc1a"
+        ]
+      }
+    },
+    {
+      "timestamp": "2025-11-06T17:54:23.900100",
+      "user": "Which unit type (1BR, 2BR, 3BR, etc.) has shown the most stable prices in District 15 during market fluctuations?",
+      "assistant": "Error generating response: Parameter validation failed:\nInvalid type for parameter modelId, value: <utils.hybrid_search.HybridSearch object at 0x000002125974F980>, type: <class 'utils.hybrid_search.HybridSearch'>, valid types: <class 'str'>",
+      "metadata": {
+        "projects_found": 20,
+        "transactions": 194,
+        "listings": 116,
+        "project_ids": [
+          "52aa6828632f64d12e38e10057b55443",
+          "7290c608b6387912461673790866b321",
+          "935310179d99f3f1e6c0a9f2440bd0a2",
+          "a92f2edcc3dc1f8ed89e266062f1291b",
+          "aa293b4e32912585983a1403c1afc123",
+          "263a650001d8038a4ecd53984db198ac",
+          "659b96a70e35553c6c90ec974d3a9430",
+          "9a36fe9137eddce8e42d5dfc4889ae14",
+          "3a0145928561407052a234a5edd3a91a",
+          "82d4c2c0047d5c7fc13a4e32830a63d4",
+          "e3f4a79d50420f616b7d225e86f8e613",
+          "8596afed83f12982254798853635ce9c",
+          "45e47aadbbc888c2344f2d37a86d055c",
+          "8c4a3bfe1194af3ce239069858612376",
+          "f390593d55e73ea20eb3460cb5046f35",
+          "223366666f9e2e8bda4c05ff4b33c825",
+          "e1fa3e253b8aefac5b7ef26044d9f00b",
+          "8f6044ced4b38037ea0dfd85ff449a8e",
+          "6e29a8577a6d55ec66ccc22608c33b8b",
+          "2f4839fd1406970faf9ca12f7db937a7"
+        ]
+      }
+    },
+    {
+      "timestamp": "2025-11-06T17:54:28.634593",
+      "user": "What are the average prices in RCR region?",
+      "assistant": "Error generating response: Parameter validation failed:\nInvalid type for parameter modelId, value: <utils.hybrid_search.HybridSearch object at 0x000002125974F980>, type: <class 'utils.hybrid_search.HybridSearch'>, valid types: <class 'str'>",
+      "metadata": {
+        "projects_found": 20,
+        "transactions": 21,
+        "listings": 20,
+        "project_ids": [
+          "bebd25c1139b49c68f27d95ad5634ce6",
+          "db9791a25753b921874cb1c47cc82ee5",
+          "736bb521c3921772f4ccc35a8a824b27",
+          "051ff011a244a8bddb51504ea24f9444",
+          "a9732b26fb23c360631f17c6afcc239b",
+          "e28915eb1c7ce593129e6f7d11ea2183",
+          "cb1468168ede22b1b33d013055188438",
+          "55faa08c5fd6a5ee36597a5d8341149f",
+          "201a4997fb3da8b8ba2fc3f0f2e9eb8d",
+          "c32e0db665e3cc4622df49826881aede",
+          "19fb324c2dc5247f0188aec41d3c173b",
+          "e848984b4bf13be2767dffb06523134f",
+          "e34bf8038253d6df36f4d5a6de732990",
+          "1a86e9a1ccc808dd938d96e8cf455199",
+          "02c4c7cfc048113abf0768d2960ec9bc",
+          "3f004cd93c641aa82e0e8008ec18ba21",
+          "7d03dc024f95aa1e28d62869caba66bc",
+          "ae0c5f83b982113842fec5187f4e47fb",
+          "82d0148726d9fa5f7811f80e3644d629",
+          "51a11b834c496f955fc44aa2f5cc8fdc"
+        ]
+      }
+    },
+    {
+      "timestamp": "2025-11-06T17:54:33.258922",
+      "user": "Show me 2 bedroom condos for rent along Circle Line",
+      "assistant": "Error generating response: Parameter validation failed:\nInvalid type for parameter modelId, value: <utils.hybrid_search.HybridSearch object at 0x000002125974F980>, type: <class 'utils.hybrid_search.HybridSearch'>, valid types: <class 'str'>",
+      "metadata": {
+        "projects_found": 5,
+        "transactions": 30,
+        "listings": 100,
+        "project_ids": [
+          "6ff2f7bf659d0b0a65d1362932101788",
+          "39c14b98c747bf217c57167fee512dbb",
+          "288407d16bfc25167152053d92145f48",
+          "04e289e0ea11c67c9a25b26bc1cc4ac2",
+          "892b6cb3afb4335fe1247eee23d9f425"
+        ]
+      }
+    },
+    {
+      "timestamp": "2025-11-06T17:54:38.662130",
+      "user": "Show me transactions for Central Heights",
+      "assistant": "Error generating response: Parameter validation failed:\nInvalid type for parameter modelId, value: <utils.hybrid_search.HybridSearch object at 0x000002125974F980>, type: <class 'utils.hybrid_search.HybridSearch'>, valid types: <class 'str'>",
+      "metadata": {
+        "projects_found": 5,
+        "transactions": 70,
+        "listings": 26,
+        "project_ids": [
+          "8d57aaab9e86c71b7f9c145d38616dfc",
+          "3f9058cd49f4f153af0a5ee0a2653d25",
+          "9ba6689b9551fcfa548684f685e7c205",
+          "2156a601692ba1b343b40e66587d5849",
+          "4f450b5ded5054e267facd614cc3b9f2"
+        ]
+      }
+    },
+    {
+      "timestamp": "2025-11-06T17:54:52.017364",
+      "user": "List the top 5 private condos with the highest average PSF in the last 3 months",
+      "assistant": "Error generating response: Parameter validation failed:\nInvalid type for parameter modelId, value: <utils.hybrid_search.HybridSearch object at 0x000002125974F980>, type: <class 'utils.hybrid_search.HybridSearch'>, valid types: <class 'str'>",
+      "metadata": {
+        "projects_found": 20,
+        "transactions": 59,
+        "listings": 169,
+        "project_ids": [
+          "940e6f8bfc08347b2bf3e9b6fb2660ef",
+          "31cf857f61269576823dc412aecb603b",
+          "cc8a76419bf365493f4ae3e2f56a736c",
+          "ff7bcc6ea943291ac08f3f0622b4c505",
+          "58ce3062f6300547c41fe0d5e0f6f686",
+          "e96643f020b0cd3822708397b4172ffc",
+          "34428b6ec4f5ab8d52e7810650b325fb",
+          "82a10ab1d1b6fd61503c35d0c94006de",
+          "c58ca1064aa8000aeffb66f59ea40fae",
+          "f33adf519b228d3eb6b1bcb21cba0518",
+          "25863069c65a5054ad54275e5ee5622f",
+          "02a9c832b415f64c12e5ff8ceda83928",
+          "e5ee5d23f21887bdde9c8f5b551524ef",
+          "b8707ec3520587b01cb5ee9f32380401",
+          "b5e89560154248ee0d68dc912530fb36",
+          "39953f17519417d1009be7531503794d",
+          "312e90871172dd0d6e26f1debce08ee8",
+          "78e5aff5d7233c84380cd70ff5aec058",
+          "62635a072ec4ded20db9433cd446ba42",
+          "49ca3f89e79c5afe25de6075656ddcdf"
+        ]
+      }
+    },
+    {
+      "timestamp": "2025-11-06T17:55:02.515677",
+      "user": "What are the transaction volumes for 3-bedroom units across all districts in 2023?",
+      "assistant": "Error generating response: Parameter validation failed:\nInvalid type for parameter modelId, value: <utils.hybrid_search.HybridSearch object at 0x000002125974F980>, type: <class 'utils.hybrid_search.HybridSearch'>, valid types: <class 'str'>",
+      "metadata": {
+        "projects_found": 20,
+        "transactions": 71,
+        "listings": 157,
+        "project_ids": [
+          "11abbda90841049419baff81941b05b6",
+          "78965bd54375fc3a07c10eaeeca55b5a",
+          "624e3d2b20fba735d5c6f346c5c4639f",
+          "027acb636f9664810e13bdc9a0f70f30",
+          "594f2623860756b8267a4d82d74ff375",
+          "5854d41356ebd2b618c6a38908f4e1ae",
+          "005ad28a2c593af8aec63e20e3cfc6f1",
+          "6e0332b142890d073b33275c964b8abb",
+          "561619a33e4ed8a21b195d1f7be4cd45",
+          "b5a888996cbdd12a77f51daffa941673",
+          "35865f526fc2ac7e6329952ab16befc4",
+          "50543069ce8d48755bc159429c5cd503",
+          "160202865505dea6d154ab4a5578b7eb",
+          "888b668edf9ae5cbd6f5de5be1d390e3",
+          "816c2aebdc8a7e2833906e7eaf4138d9",
+          "8ebe156c1871cc39b389ec671ccd0ee7",
+          "0079ced7eda0260751246cf9d7748a8e",
+          "d8c35471004bfabee50705751a6a3062",
+          "e03ea5323fea224a53b995e5c379a578",
+          "8068a6586db2d7b6fac929c24dc3a07f"
+        ]
+      }
+    },
+    {
+      "timestamp": "2025-11-06T17:55:06.327008",
+      "user": "What's the average price per square foot in District 10?",
+      "assistant": "Error generating response: Parameter validation failed:\nInvalid type for parameter modelId, value: <utils.hybrid_search.HybridSearch object at 0x000002125974F980>, type: <class 'utils.hybrid_search.HybridSearch'>, valid types: <class 'str'>",
+      "metadata": {
+        "projects_found": 20,
+        "transactions": 186,
+        "listings": 98,
+        "project_ids": [
+          "7dbb9c2382fc12a79643d58d8d0c53c4",
+          "b40c4d0f28f493452f6415d5c1b1f40e",
+          "ed13588c555a8ddcc18d1f309ecf3618",
+          "2367a7d414420a09b7913273101005eb",
+          "2e4ce50cd1144f6fe7dc548f1f892ac3",
+          "b0027df985f3ad92755aa468cf5f2e7d",
+          "b294c23662f8a291744ef39e4a9e1441",
+          "d1fb833581dcb62191682a9a55052d26",
+          "d876b87bc590e7ee56511b9544ce16b8",
+          "770ce21110013547038b7a5debfc8488",
+          "1ccdaff77b04a58259e64b79ee168846",
+          "6c3755e8410130b0ce31a05d4b5108fe",
+          "87507820e7cad4788676c77bef20db30",
+          "5f9c30622cdf7246d0acc9496bae500d",
+          "fa51f59951d972884f869a6c2706a1ac",
+          "a11932568d49b8a240e8b5a07b7b8472",
+          "b9d2dbce93e87f041fe316052db4825c",
+          "253e8b69548799e0c1ef6bf661fb8f5f",
+          "f77d4cebcaa32b5d382f3d1836a4a951",
+          "3e1bf5003335f9b81c4f3393707f2785"
+        ]
+      }
+    },
+    {
+      "timestamp": "2025-11-06T17:55:10.707230",
+      "user": "Show me new sale transactions in District 15",
+      "assistant": "Error generating response: Parameter validation failed:\nInvalid type for parameter modelId, value: <utils.hybrid_search.HybridSearch object at 0x000002125974F980>, type: <class 'utils.hybrid_search.HybridSearch'>, valid types: <class 'str'>",
+      "metadata": {
+        "projects_found": 5,
+        "transactions": 75,
+        "listings": 52,
+        "project_ids": [
+          "52aa6828632f64d12e38e10057b55443",
+          "7290c608b6387912461673790866b321",
+          "935310179d99f3f1e6c0a9f2440bd0a2",
+          "a92f2edcc3dc1f8ed89e266062f1291b",
+          "aa293b4e32912585983a1403c1afc123"
+        ]
+      }
+    },
+    {
+      "timestamp": "2025-11-06T17:55:14.555561",
+      "user": "Show me transactions for units with pool view in Marina Bay",
+      "assistant": "Error generating response: Parameter validation failed:\nInvalid type for parameter modelId, value: <utils.hybrid_search.HybridSearch object at 0x000002125974F980>, type: <class 'utils.hybrid_search.HybridSearch'>, valid types: <class 'str'>",
+      "metadata": {
+        "projects_found": 5,
+        "transactions": 30,
+        "listings": 40,
+        "project_ids": [
+          "416451efcef3135a4a000fcbe0cbd759",
+          "abaada74b5378721f8441a3bca1a1203",
+          "ae5827dbb2a78e5418c501fbf04c3d65",
+          "be7205cfa7830315dc90133850de73d8",
+          "4b2c96c6235691445a5ebcffc7d1fc1a"
+        ]
+      }
+    },
+    {
+      "timestamp": "2025-11-06T17:55:20.137510",
+      "user": "Which floor level at The Interlace has seen the highest price appreciation in the last 2 years?",
+      "assistant": "Error generating response: Parameter validation failed:\nInvalid type for parameter modelId, value: <utils.hybrid_search.HybridSearch object at 0x000002125974F980>, type: <class 'utils.hybrid_search.HybridSearch'>, valid types: <class 'str'>",
+      "metadata": {
+        "projects_found": 20,
+        "transactions": 21,
+        "listings": 120,
+        "project_ids": [
+          "dc1b20f2ac57e72b91d88efd0e5932ae",
+          "96720177efe000d82b08730737d68743",
+          "9549500c274d754a9c986bd7c640f823",
+          "e60fc94a3cd39e4817334edcf05dccd8",
+          "4c7f52724e9e0c3599bc2d7930b6c863",
+          "8393a278c44b9a69e56e481c19bacc62",
+          "83fc29c5eddbd8e10d7a9557606e302d",
+          "d2b46b75f359cac10bacaf7a8d778419",
+          "b905f1effdae73701d9bb4d928836236",
+          "f83e4e8109432b70e831b02eda288f7b",
+          "7faac08a8d5eba326553517708195b04",
+          "cc8a76419bf365493f4ae3e2f56a736c",
+          "c0866ef7e70c2eefa31b78824b4ce272",
+          "0009c6e8e21e1ad9b7eb6757b2560b51",
+          "68bcde0a3a70f0a5a5ad504018710393",
+          "a7dbaa478183db35a0508b3b4f14fe35",
+          "5abe17278092db27b559d01fcb24ace9",
+          "82a10ab1d1b6fd61503c35d0c94006de",
+          "4500dba75533c879cc3165a9f52adb63",
+          "d1638c9893544b0ff7449709a362554d"
+        ]
+      }
+    },
+    {
+      "timestamp": "2025-11-06T17:55:28.900577",
+      "user": "Which condominiums in District 10 have the highest price per square foot?",
+      "assistant": "Error generating response: Parameter validation failed:\nInvalid type for parameter modelId, value: <utils.hybrid_search.HybridSearch object at 0x000002125974F980>, type: <class 'utils.hybrid_search.HybridSearch'>, valid types: <class 'str'>",
+      "metadata": {
+        "projects_found": 20,
+        "transactions": 31,
+        "listings": 109,
+        "project_ids": [
+          "34428b6ec4f5ab8d52e7810650b325fb",
+          "13b4a4c2c0f5ae0ff0189ade351d2fb2",
+          "fa4f9cc5ee0fa72892f175b4721ef329",
+          "a85883fd543b3c200e0e8da9fd4f5118",
+          "f3329c483814470931d65f036db1965c",
+          "a1603fc858c0ba2428054412aff89273",
+          "f7b12e24c070830e0be245e04386078e",
+          "1a05c8b109c6a5fc37b26f190839d02a",
+          "892b6cb3afb4335fe1247eee23d9f425",
+          "411d01ba21565f779bcce1cb9985ea43",
+          "06337e72e5ac1f98ab0fe58c757eadb7",
+          "78e5aff5d7233c84380cd70ff5aec058",
+          "ccf2bc0b87b2f13f503c7f17123d3f11",
+          "c9d2d3ab4e3d6848e967820f0d1ca1ff",
+          "49ca3f89e79c5afe25de6075656ddcdf",
+          "d1638c9893544b0ff7449709a362554d",
+          "ae091f90f74dc65f02c3d63166c26c47",
+          "b65638d31df405d638c377087e707419",
+          "40c758839e78164143d21957d8b724a9",
+          "a9b57718f0e084a588a8e5991d235733"
+        ]
+      }
+    },
+    {
+      "timestamp": "2025-11-06T17:55:36.070771",
+      "user": "Show me transactions for dual-key units in District 19",
+      "assistant": "Error generating response: Parameter validation failed:\nInvalid type for parameter modelId, value: <utils.hybrid_search.HybridSearch object at 0x000002125974F980>, type: <class 'utils.hybrid_search.HybridSearch'>, valid types: <class 'str'>",
+      "metadata": {
+        "projects_found": 5,
+        "transactions": 61,
+        "listings": 81,
+        "project_ids": [
+          "33adf40e7d31eb40e35278e18c275dc3",
+          "efe7c2af6a1eb52f584774a6a73379a1",
+          "6051d08009a4db2e557224fffb9606c8",
+          "7a3ca1dee3fe715af50a2aad575e7fe8",
+          "16cf65ba61d0a730486d8bbec18c0d8c"
+        ]
+      }
+    },
+    {
+      "timestamp": "2025-11-06T17:55:40.605853",
+      "user": "What are the transaction trends for 2-bedroom units in District 9 vs District 10?",
+      "assistant": "Error generating response: Parameter validation failed:\nInvalid type for parameter modelId, value: <utils.hybrid_search.HybridSearch object at 0x000002125974F980>, type: <class 'utils.hybrid_search.HybridSearch'>, valid types: <class 'str'>",
+      "metadata": {
+        "projects_found": 20,
+        "transactions": 31,
+        "listings": 120,
+        "project_ids": [
+          "34428b6ec4f5ab8d52e7810650b325fb",
+          "13b4a4c2c0f5ae0ff0189ade351d2fb2",
+          "fa4f9cc5ee0fa72892f175b4721ef329",
+          "a85883fd543b3c200e0e8da9fd4f5118",
+          "f3329c483814470931d65f036db1965c",
+          "a1603fc858c0ba2428054412aff89273",
+          "f7b12e24c070830e0be245e04386078e",
+          "1a05c8b109c6a5fc37b26f190839d02a",
+          "892b6cb3afb4335fe1247eee23d9f425",
+          "411d01ba21565f779bcce1cb9985ea43",
+          "277b54b92be66789531e21ddb060888e",
+          "e96643f020b0cd3822708397b4172ffc",
+          "117cd464011348d7b5661595f84a29ed",
+          "1c1c8d86c2ebbd3402ac39e3fe0fc3e1",
+          "8393a278c44b9a69e56e481c19bacc62",
+          "ab72d0fa6b6736758b237f0fe6eda74f",
+          "c0706cfbaaa87f87fb1d47c286a766a2",
+          "1d7a2644743b972212cfeac7b34c84db",
+          "68bcde0a3a70f0a5a5ad504018710393",
+          "96720177efe000d82b08730737d68743"
+        ]
+      }
+    },
+    {
+      "timestamp": "2025-11-06T17:55:45.499079",
+      "user": "What's the price trend for 1-bedroom units in District 9 over the last 3 years?",
+      "assistant": "Error generating response: Parameter validation failed:\nInvalid type for parameter modelId, value: <utils.hybrid_search.HybridSearch object at 0x000002125974F980>, type: <class 'utils.hybrid_search.HybridSearch'>, valid types: <class 'str'>",
+      "metadata": {
+        "projects_found": 5,
+        "transactions": 60,
+        "listings": 100,
+        "project_ids": [
+          "277b54b92be66789531e21ddb060888e",
+          "e96643f020b0cd3822708397b4172ffc",
+          "117cd464011348d7b5661595f84a29ed",
+          "1c1c8d86c2ebbd3402ac39e3fe0fc3e1",
+          "8393a278c44b9a69e56e481c19bacc62"
+        ]
+      }
+    },
+    {
+      "timestamp": "2025-11-06T17:55:49.197057",
+      "user": "What's the price trend for shoebox units in District 9 over the last 3 years?",
+      "assistant": "Error generating response: Parameter validation failed:\nInvalid type for parameter modelId, value: <utils.hybrid_search.HybridSearch object at 0x000002125974F980>, type: <class 'utils.hybrid_search.HybridSearch'>, valid types: <class 'str'>",
+      "metadata": {
+        "projects_found": 5,
+        "transactions": 60,
+        "listings": 100,
+        "project_ids": [
+          "277b54b92be66789531e21ddb060888e",
+          "e96643f020b0cd3822708397b4172ffc",
+          "117cd464011348d7b5661595f84a29ed",
+          "1c1c8d86c2ebbd3402ac39e3fe0fc3e1",
+          "8393a278c44b9a69e56e481c19bacc62"
+        ]
+      }
+    },
+    {
+      "timestamp": "2025-11-06T17:55:52.596443",
+      "user": "Can you show me retail rent transactions in Punggol?",
+      "assistant": "Error generating response: Parameter validation failed:\nInvalid type for parameter modelId, value: <utils.hybrid_search.HybridSearch object at 0x000002125974F980>, type: <class 'utils.hybrid_search.HybridSearch'>, valid types: <class 'str'>",
+      "metadata": {
+        "projects_found": 5,
+        "transactions": 31,
+        "listings": 0,
+        "project_ids": [
+          "df38f586ce7add3d28193e8de3655f87",
+          "fbe5d9abf0cfa4ea19ae286a8698a561",
+          "8fa2f1520d8078f55d6016a96583fb6e",
+          "9eb54525bdcd1d6ce471dd22abc9fc55",
+          "fbaa99e2f5d4abdd29bb46fa123fb44b"
+        ]
+      }
+    },
+    {
+      "timestamp": "2025-11-06T17:55:57.165084",
+      "user": "Give me the transactions of Gisborne Light",
+      "assistant": "Error generating response: Parameter validation failed:\nInvalid type for parameter modelId, value: <utils.hybrid_search.HybridSearch object at 0x000002125974F980>, type: <class 'utils.hybrid_search.HybridSearch'>, valid types: <class 'str'>",
+      "metadata": {
+        "projects_found": 5,
+        "transactions": 60,
+        "listings": 60,
+        "project_ids": [
+          "7aaee09cee259078ac615e7d1bc2ac60",
+          "eb446a27312424e41306a50762ec3f1b",
+          "2b482cb8c95040e046d5a6cefe3c8906",
+          "256a8bdeb583e093e9ee6a1be4315d91",
+          "f40187791ca47ab004f0cfe32e71560f"
+        ]
+      }
+    },
+    {
+      "timestamp": "2025-11-06T17:56:00.157186",
+      "user": "  ",
+      "assistant": "Error generating response: Parameter validation failed:\nInvalid type for parameter modelId, value: <utils.hybrid_search.HybridSearch object at 0x000002125974F980>, type: <class 'utils.hybrid_search.HybridSearch'>, valid types: <class 'str'>",
+      "metadata": {
+        "projects_found": 0,
+        "transactions": 0,
+        "listings": 0,
+        "project_ids": []
+      }
+    },
+    {
+      "timestamp": "2025-11-06T17:56:07.639988",
+      "user": "What was the rental rate (in $/sqft) for One Pearl Bank in May 2024?",
+      "assistant": "Error generating response: Parameter validation failed:\nInvalid type for parameter modelId, value: <utils.hybrid_search.HybridSearch object at 0x000002125974F980>, type: <class 'utils.hybrid_search.HybridSearch'>, valid types: <class 'str'>",
+      "metadata": {
+        "projects_found": 5,
+        "transactions": 23,
+        "listings": 100,
+        "project_ids": [
+          "5f0f7f2b1bd6de9a7c6c958951dd8cb3",
+          "2ecee8cee7dcf5ccc16b81339791ef09",
+          "a43349f5eb78fcdd81327ef80311b7e7",
+          "312cdea8ecab829b0233726274820938",
+          "6e0f2f528eb0113c7b8f13a0a1d1852b"
+        ]
+      }
+    },
+    {
+      "timestamp": "2025-11-06T17:56:20.115234",
+      "user": "What is the average price difference between units with and without balcony in Marina One?",
+      "assistant": "Error generating response: Parameter validation failed:\nInvalid type for parameter modelId, value: <utils.hybrid_search.HybridSearch object at 0x000002125974F980>, type: <class 'utils.hybrid_search.HybridSearch'>, valid types: <class 'str'>",
+      "metadata": {
+        "projects_found": 20,
+        "transactions": 55,
+        "listings": 40,
+        "project_ids": [
+          "ce8b864f16459f7130fc9e1564f7de10",
+          "7d3b196222008a8175eb89e1b02ec3bc",
+          "a182ddf70fc28732be720bb40bbe90d1",
+          "416451efcef3135a4a000fcbe0cbd759",
+          "4b2c96c6235691445a5ebcffc7d1fc1a",
+          "16fdee5b50a0ca2b66766f33cf43b00b",
+          "806af541ac8f751425cf919f222fdf5e",
+          "2dfd78f3223285298d4d1a4dd7ed8736",
+          "abaada74b5378721f8441a3bca1a1203",
+          "766187321db9fe52a9e2430daee14d34",
+          "be7205cfa7830315dc90133850de73d8",
+          "ae5827dbb2a78e5418c501fbf04c3d65",
+          "0482eeb3671089433f3339aeebd69a62",
+          "776951f4ffff426de90004d937e9e7fc",
+          "817af54fdc439cc8255c7104df7032c8",
+          "e07c2d6638377de3f660163631f3e899",
+          "b0beb592c3b1ab93d52f5797f743c9dc",
+          "09d792b42a1d3fdc238af9338cf2e6fe",
+          "9d627f65b90b95e707854136d967cf6b",
+          "3585f0a909b1711c8cc0a87590254030"
+        ]
+      }
+    },
+    {
+      "timestamp": "2025-11-06T17:56:23.495543",
+      "user": "What are the highest priced transactions in 2023?",
+      "assistant": "Error generating response: Parameter validation failed:\nInvalid type for parameter modelId, value: <utils.hybrid_search.HybridSearch object at 0x000002125974F980>, type: <class 'utils.hybrid_search.HybridSearch'>, valid types: <class 'str'>",
+      "metadata": {
+        "projects_found": 2,
+        "transactions": 0,
+        "listings": 0,
+        "project_ids": [
+          "3157070473e7392da25daf1c690dbc36",
+          "23932aee8d77c3805e47d77d6282b29a"
+        ]
+      }
+    },
+    {
+      "timestamp": "2025-11-06T17:56:27.737021",
+      "user": "What are the resale transactions in Orchard area?",
+      "assistant": "Error generating response: Parameter validation failed:\nInvalid type for parameter modelId, value: <utils.hybrid_search.HybridSearch object at 0x000002125974F980>, type: <class 'utils.hybrid_search.HybridSearch'>, valid types: <class 'str'>",
+      "metadata": {
+        "projects_found": 5,
+        "transactions": 58,
+        "listings": 40,
+        "project_ids": [
+          "e216a7b96c1e65e2c8de41aa8d184c96",
+          "872cad7981b62432cb41897cb4a2b36d",
+          "125e5097e44166660b849eeca6c26edd",
+          "c643b420a572cb703a9ee102babd88d9",
+          "38a91a7c48a1ae9ac4fe070e43238203"
+        ]
+      }
+    },
+    {
+      "timestamp": "2025-11-06T17:56:33.885724",
+      "user": "Which unit at The Sail @ Marina Bay had the highest price per square foot (PSF)?",
+      "assistant": "Error generating response: Parameter validation failed:\nInvalid type for parameter modelId, value: <utils.hybrid_search.HybridSearch object at 0x000002125974F980>, type: <class 'utils.hybrid_search.HybridSearch'>, valid types: <class 'str'>",
+      "metadata": {
+        "projects_found": 20,
+        "transactions": 55,
+        "listings": 100,
+        "project_ids": [
+          "e084050f9cace1f4ba90136079400518",
+          "0cef0ff764ec5a3325bb01d881fc8d0d",
+          "8becefa5987df57571049afe3956b060",
+          "09c93f14200f80c1ca265b785c9e7be8",
+          "776951f4ffff426de90004d937e9e7fc",
+          "a16a8ba991eac6fb41e455b0d829cab1",
+          "a94554dbe49c4156d311fdcd003befa9",
+          "6abf1eec5ce860167aea239775f995f3",
+          "71f9205dba71f403a72ad132358bbce1",
+          "22362d325eba0598fd05f2b0684770a7",
+          "1e25b1b5e58f831d46c3332ee467a90a",
+          "b5820ef4a3480d5298b78b4580c5854d",
+          "764beda2cfadfa3179f267e1730fb3a6",
+          "00ab123595207a82486df11b511a0396",
+          "2dfd78f3223285298d4d1a4dd7ed8736",
+          "1b70d41485718e6e69a01cccb287c05a",
+          "2feb0a5b59e8245797900a86361962ce",
+          "952c4f7c272842b1983a5bf643074e45",
+          "73dd7e911d7b7c2c8761b69eaaa73253",
+          "ad0a905e5fdee9de748a04772b13c8ad"
+        ]
+      }
+    },
+    {
+      "timestamp": "2025-11-06T17:56:37.670886",
+      "user": "Compare price trends between District 9 and District 10",
+      "assistant": "Error generating response: Parameter validation failed:\nInvalid type for parameter modelId, value: <utils.hybrid_search.HybridSearch object at 0x000002125974F980>, type: <class 'utils.hybrid_search.HybridSearch'>, valid types: <class 'str'>",
+      "metadata": {
+        "projects_found": 20,
+        "transactions": 122,
+        "listings": 74,
+        "project_ids": [
+          "7dbb9c2382fc12a79643d58d8d0c53c4",
+          "b40c4d0f28f493452f6415d5c1b1f40e",
+          "ed13588c555a8ddcc18d1f309ecf3618",
+          "2367a7d414420a09b7913273101005eb",
+          "2e4ce50cd1144f6fe7dc548f1f892ac3",
+          "b0027df985f3ad92755aa468cf5f2e7d",
+          "b294c23662f8a291744ef39e4a9e1441",
+          "d1fb833581dcb62191682a9a55052d26",
+          "d876b87bc590e7ee56511b9544ce16b8",
+          "770ce21110013547038b7a5debfc8488",
+          "e3422379abc07fb7ab7d6d093f1861de",
+          "cc72258911dab9aee7d2249bc12fd495",
+          "2cba8bc9af93ea32282cff83f42fac21",
+          "b873698a4c166a170bdcc6714173a16c",
+          "df98099b1e7d38d259ac1dc023373768",
+          "0f7466dbf03bf604a5abf3c0d439afb5",
+          "19ebdcca4996a373dc5197ca1c9dcba5",
+          "2eec3b6045342cd9ddb8784b2abca1e8",
+          "7c479761555a69014e8dbf46727f2d4e",
+          "4f59bff8053f3d099dedc45c283990ed"
+        ]
+      }
+    },
+    {
+      "timestamp": "2025-11-06T17:56:42.374591",
+      "user": "Compare transaction prices between high floor and low floor units in The Sail",
+      "assistant": "Error generating response: Parameter validation failed:\nInvalid type for parameter modelId, value: <utils.hybrid_search.HybridSearch object at 0x000002125974F980>, type: <class 'utils.hybrid_search.HybridSearch'>, valid types: <class 'str'>",
+      "metadata": {
+        "projects_found": 20,
+        "transactions": 35,
+        "listings": 100,
+        "project_ids": [
+          "a94554dbe49c4156d311fdcd003befa9",
+          "da89affe6deb7de64e06c9176630eeab",
+          "6a55918361e06cde853ec70daacdaa7b",
+          "4704a32c523a1bb0927d026315c2eb16",
+          "97113b9561c609d32004c3ace0dd16a1",
+          "fd63c19226d1b060cc8777e4f7c14e5a",
+          "600ea084fce52e0707f9db49447737b1",
+          "2feb0a5b59e8245797900a86361962ce",
+          "8dc1c60655807e7833d3026d61b2c5bf",
+          "644fe9b5031ceb209f34a8eb3ffe2f92",
+          "0d6ad74355ea3e5c0b863d31c081bdc5",
+          "e4c23a67fb1764fcc6a941fe9be2a697",
+          "f047284c59e706b6d476b628913f71a5",
+          "ab7adbe7220bd7000abc3d017fe8fc3b",
+          "557b19a07e7f2219db0ffd75af00e899",
+          "1969c3bf16343999adeccf67fcd2da91",
+          "e13279b1a6ab6775d22e96705b581e86",
+          "479c522b0fc3d9451e56d578d0421125",
+          "e20607cd1889a71c00bb4b744ba2c556",
+          "db7f012e2fbb997c5d775f2064b61efc"
+        ]
+      }
+    },
+    {
+      "timestamp": "2025-11-06T17:56:54.316667",
+      "user": "What are the transaction volumes in Marina Bay area in 2023?",
+      "assistant": "Error generating response: Parameter validation failed:\nInvalid type for parameter modelId, value: <utils.hybrid_search.HybridSearch object at 0x000002125974F980>, type: <class 'utils.hybrid_search.HybridSearch'>, valid types: <class 'str'>",
+      "metadata": {
+        "projects_found": 5,
+        "transactions": 23,
+        "listings": 40,
+        "project_ids": [
+          "416451efcef3135a4a000fcbe0cbd759",
+          "abaada74b5378721f8441a3bca1a1203",
+          "ae5827dbb2a78e5418c501fbf04c3d65",
+          "be7205cfa7830315dc90133850de73d8",
+          "4b2c96c6235691445a5ebcffc7d1fc1a"
+        ]
+      }
+    },
+    {
+      "timestamp": "2025-11-06T17:56:55.593495",
+      "user": "List all transactions for The M condo along Middle Road, including unit floor numbers and PSF",
+      "assistant": "Error generating response: Parameter validation failed:\nInvalid type for parameter modelId, value: <utils.hybrid_search.HybridSearch object at 0x000002125974F980>, type: <class 'utils.hybrid_search.HybridSearch'>, valid types: <class 'str'>",
+      "metadata": {
+        "projects_found": 5,
+        "transactions": 30,
+        "listings": 40,
+        "project_ids": [
+          "416451efcef3135a4a000fcbe0cbd759",
+          "4b2c96c6235691445a5ebcffc7d1fc1a",
+          "abaada74b5378721f8441a3bca1a1203",
+          "ae5827dbb2a78e5418c501fbf04c3d65",
+          "be7205cfa7830315dc90133850de73d8"
+        ]
+      }
+    },
+    {
+      "timestamp": "2025-11-06T17:57:08.828067",
+      "user": "Which floor level at Marina One offers the best value in terms of price per square foot relative to view quality?",
+      "assistant": "Error generating response: Parameter validation failed:\nInvalid type for parameter modelId, value: <utils.hybrid_search.HybridSearch object at 0x000002125974F980>, type: <class 'utils.hybrid_search.HybridSearch'>, valid types: <class 'str'>",
+      "metadata": {
+        "projects_found": 15,
+        "transactions": 61,
+        "listings": 80,
+        "project_ids": [
+          "416451efcef3135a4a000fcbe0cbd759",
+          "4b2c96c6235691445a5ebcffc7d1fc1a",
+          "abaada74b5378721f8441a3bca1a1203",
+          "ae5827dbb2a78e5418c501fbf04c3d65",
+          "be7205cfa7830315dc90133850de73d8",
+          "ce8b864f16459f7130fc9e1564f7de10",
+          "7d3b196222008a8175eb89e1b02ec3bc",
+          "806af541ac8f751425cf919f222fdf5e",
+          "4b2c96c6235691445a5ebcffc7d1fc1a",
+          "a182ddf70fc28732be720bb40bbe90d1",
+          "776951f4ffff426de90004d937e9e7fc",
+          "2dfd78f3223285298d4d1a4dd7ed8736",
+          "16fdee5b50a0ca2b66766f33cf43b00b",
+          "416451efcef3135a4a000fcbe0cbd759",
+          "abaada74b5378721f8441a3bca1a1203"
+        ]
+      }
+    },
+    {
+      "timestamp": "2025-11-06T17:57:15.455588",
+      "user": "Which project had the highest rental yield based on past year's rent vs. transaction prices?",
+      "assistant": "Error generating response: Parameter validation failed:\nInvalid type for parameter modelId, value: <utils.hybrid_search.HybridSearch object at 0x000002125974F980>, type: <class 'utils.hybrid_search.HybridSearch'>, valid types: <class 'str'>",
+      "metadata": {
+        "projects_found": 20,
+        "transactions": 41,
+        "listings": 160,
+        "project_ids": [
+          "9e3704045b2a7a8dc5a730a130116f37",
+          "bf1ccc478afad3d5469ff30eac8aec3e",
+          "67f2c7ae7623ce1239238f37ea5a56ea",
+          "027acb636f9664810e13bdc9a0f70f30",
+          "49ca3f89e79c5afe25de6075656ddcdf",
+          "efe7c2af6a1eb52f584774a6a73379a1",
+          "31cf857f61269576823dc412aecb603b",
+          "6313debd68074178401f4a519b18a19e",
+          "c94e6de1dacf1533bdeeb8af02a18481",
+          "7d9f159fdd3840246caa83a3e90e0ed6",
+          "1c1c8d86c2ebbd3402ac39e3fe0fc3e1",
+          "dd7046f546db1ba2253870b151d89f61",
+          "cb0160e84dc11086b83e2a1124ee680d",
+          "4672640c527f9691fa904543932aa42a",
+          "6d1777420c6061c23c6079c5a5a3a75f",
+          "e60fc94a3cd39e4817334edcf05dccd8",
+          "e96643f020b0cd3822708397b4172ffc",
+          "e18e0b990bdc757cb3f2f814875c741a",
+          "cc8a76419bf365493f4ae3e2f56a736c",
+          "312e90871172dd0d6e26f1debce08ee8"
+        ]
+      }
+    },
+    {
+      "timestamp": "2025-11-06T17:57:21.521464",
+      "user": "Show me sale prices for The Sail",
+      "assistant": "Error generating response: Parameter validation failed:\nInvalid type for parameter modelId, value: <utils.hybrid_search.HybridSearch object at 0x000002125974F980>, type: <class 'utils.hybrid_search.HybridSearch'>, valid types: <class 'str'>",
+      "metadata": {
+        "projects_found": 5,
+        "transactions": 23,
+        "listings": 100,
+        "project_ids": [
+          "a94554dbe49c4156d311fdcd003befa9",
+          "da89affe6deb7de64e06c9176630eeab",
+          "6a55918361e06cde853ec70daacdaa7b",
+          "4704a32c523a1bb0927d026315c2eb16",
+          "97113b9561c609d32004c3ace0dd16a1"
+        ]
+      }
+    },
+    {
+      "timestamp": "2025-11-06T17:57:25.940916",
+      "user": "Compare transactions between Marina One and The Sail",
+      "assistant": "Error generating response: Parameter validation failed:\nInvalid type for parameter modelId, value: <utils.hybrid_search.HybridSearch object at 0x000002125974F980>, type: <class 'utils.hybrid_search.HybridSearch'>, valid types: <class 'str'>",
+      "metadata": {
+        "projects_found": 10,
+        "transactions": 30,
+        "listings": 120,
+        "project_ids": [
+          "a94554dbe49c4156d311fdcd003befa9",
+          "da89affe6deb7de64e06c9176630eeab",
+          "6a55918361e06cde853ec70daacdaa7b",
+          "4704a32c523a1bb0927d026315c2eb16",
+          "97113b9561c609d32004c3ace0dd16a1",
+          "fd63c19226d1b060cc8777e4f7c14e5a",
+          "600ea084fce52e0707f9db49447737b1",
+          "2feb0a5b59e8245797900a86361962ce",
+          "8dc1c60655807e7833d3026d61b2c5bf",
+          "644fe9b5031ceb209f34a8eb3ffe2f92"
+        ]
+      }
+    },
+    {
+      "timestamp": "2025-11-06T17:57:37.055775",
+      "user": "Show me transactions of Kentish Green",
+      "assistant": "Error generating response: Parameter validation failed:\nInvalid type for parameter modelId, value: <utils.hybrid_search.HybridSearch object at 0x000002125974F980>, type: <class 'utils.hybrid_search.HybridSearch'>, valid types: <class 'str'>",
+      "metadata": {
+        "projects_found": 5,
+        "transactions": 54,
+        "listings": 41,
+        "project_ids": [
+          "bf8ffbb5e585c8b4a1ab53d13f7fe549",
+          "6e4c5c229e70c4ab7542ff4aaf0a4854",
+          "5ba8149e4dfc0b4855878bae4a23dae8",
+          "3e8f932dea1bf6870a0ef0b55e9b7b9e",
+          "7a2e11cfd75718c90ecf4294bb7b1056"
+        ]
+      }
+    },
+    {
+      "timestamp": "2025-11-06T17:57:43.367614",
+      "user": "Show me the price trend for 4-bedroom units in District 9 over the last 5 years",
+      "assistant": "Error generating response: Parameter validation failed:\nInvalid type for parameter modelId, value: <utils.hybrid_search.HybridSearch object at 0x000002125974F980>, type: <class 'utils.hybrid_search.HybridSearch'>, valid types: <class 'str'>",
+      "metadata": {
+        "projects_found": 5,
+        "transactions": 60,
+        "listings": 100,
+        "project_ids": [
+          "277b54b92be66789531e21ddb060888e",
+          "e96643f020b0cd3822708397b4172ffc",
+          "117cd464011348d7b5661595f84a29ed",
+          "1c1c8d86c2ebbd3402ac39e3fe0fc3e1",
+          "8393a278c44b9a69e56e481c19bacc62"
+        ]
+      }
+    },
+    {
+      "timestamp": "2025-11-06T17:57:48.548950",
+      "user": "Which projects in the East region have shown the most resilient prices during market downturns?",
+      "assistant": "Error generating response: Parameter validation failed:\nInvalid type for parameter modelId, value: <utils.hybrid_search.HybridSearch object at 0x000002125974F980>, type: <class 'utils.hybrid_search.HybridSearch'>, valid types: <class 'str'>",
+      "metadata": {
+        "projects_found": 20,
+        "transactions": 171,
+        "listings": 82,
+        "project_ids": [
+          "c7e0274e4c1666fb345b64e1a93a152f",
+          "a0a951046d0401580fc69b4490b8a15d",
+          "f0149df827af856f99eef2a2b68501a0",
+          "6c5499d0aabc6664427b37112ad31ce3",
+          "cb4137ca57ddb5c9ce1da341332deb3c",
+          "f90d3b8bf47b7829c8b1e0981a552952",
+          "1c4302b30ac4f9ef64a097d5fed1bd68",
+          "6b15955bed9275fcbba0d5e9a0a73064",
+          "24aeae75b5e62f2f12b62eed80050f16",
+          "059e7d73d64a3756c273398f5ada2dbe",
+          "fb3c9eadabd9f65ad936840775a936d7",
+          "ab65a86c977bad12664e0d4f14cd1b1c",
+          "f9a61b0038c63b93c3bf7cb4e9178f75",
+          "47c52a0b8313319cdb07eabc6808d5d0",
+          "03066912135641a645746684f87319ad",
+          "8f4ce69bef680a2455a766b2c6467c72",
+          "40be8806eb782e636684e3be41129726",
+          "6a200bd0c48d2035848fd5b61274d674",
+          "35477947c3154277a7fa817dcf1064bb",
+          "6ae2633d960967f2b4f0895cf8f9b268"
+        ]
+      }
+    },
+    {
+      "timestamp": "2025-11-06T17:57:49.780105",
+      "user": "Show me transactions in OCR from the last 6 months",
+      "assistant": "Error generating response: Parameter validation failed:\nInvalid type for parameter modelId, value: <utils.hybrid_search.HybridSearch object at 0x000002125974F980>, type: <class 'utils.hybrid_search.HybridSearch'>, valid types: <class 'str'>",
+      "metadata": {
+        "projects_found": 20,
+        "transactions": 171,
+        "listings": 82,
+        "project_ids": [
+          "03066912135641a645746684f87319ad",
+          "059e7d73d64a3756c273398f5ada2dbe",
+          "1c4302b30ac4f9ef64a097d5fed1bd68",
+          "24aeae75b5e62f2f12b62eed80050f16",
+          "35477947c3154277a7fa817dcf1064bb",
+          "40be8806eb782e636684e3be41129726",
+          "47c52a0b8313319cdb07eabc6808d5d0",
+          "6a200bd0c48d2035848fd5b61274d674",
+          "6ae2633d960967f2b4f0895cf8f9b268",
+          "6b15955bed9275fcbba0d5e9a0a73064",
+          "6c5499d0aabc6664427b37112ad31ce3",
+          "8f4ce69bef680a2455a766b2c6467c72",
+          "a0a951046d0401580fc69b4490b8a15d",
+          "ab65a86c977bad12664e0d4f14cd1b1c",
+          "c7e0274e4c1666fb345b64e1a93a152f",
+          "cb4137ca57ddb5c9ce1da341332deb3c",
+          "f0149df827af856f99eef2a2b68501a0",
+          "f90d3b8bf47b7829c8b1e0981a552952",
+          "f9a61b0038c63b93c3bf7cb4e9178f75",
+          "fb3c9eadabd9f65ad936840775a936d7"
+        ]
+      }
+    },
+    {
+      "timestamp": "2025-11-06T17:57:53.379129",
+      "user": "Show me some HDB unit prices in Woodlands",
+      "assistant": "Error generating response: Parameter validation failed:\nInvalid type for parameter modelId, value: <utils.hybrid_search.HybridSearch object at 0x000002125974F980>, type: <class 'utils.hybrid_search.HybridSearch'>, valid types: <class 'str'>",
+      "metadata": {
+        "projects_found": 5,
+        "transactions": 15,
+        "listings": 20,
+        "project_ids": [
+          "3a0f8f7434c7babbbb9827c785912dd1",
+          "888b668edf9ae5cbd6f5de5be1d390e3",
+          "c30e7369f753aa24df18910e433b6944",
+          "f2c72c5c59242dbba0b027fad18df6fb",
+          "594f2623860756b8267a4d82d74ff375"
+        ]
+      }
+    },
+    {
+      "timestamp": "2025-11-06T17:57:58.359934",
+      "user": "What is the valuation of Gisborne Light #04-01?",
+      "assistant": "Error generating response: Parameter validation failed:\nInvalid type for parameter modelId, value: <utils.hybrid_search.HybridSearch object at 0x000002125974F980>, type: <class 'utils.hybrid_search.HybridSearch'>, valid types: <class 'str'>",
+      "metadata": {
+        "projects_found": 5,
+        "transactions": 4,
+        "listings": 80,
+        "project_ids": [
+          "7aaee09cee259078ac615e7d1bc2ac60",
+          "256a8bdeb583e093e9ee6a1be4315d91",
+          "e759e49b955f3b030e0685c495f648f4",
+          "eb446a27312424e41306a50762ec3f1b",
+          "3cb69b36e70ec84ceafa3c8787b0743f"
+        ]
+      }
+    },
+    {
+      "timestamp": "2025-11-06T17:58:02.978769",
+      "user": "Which projects in District 15 have the most transactions?",
+      "assistant": "Error generating response: Parameter validation failed:\nInvalid type for parameter modelId, value: <utils.hybrid_search.HybridSearch object at 0x000002125974F980>, type: <class 'utils.hybrid_search.HybridSearch'>, valid types: <class 'str'>",
+      "metadata": {
+        "projects_found": 20,
+        "transactions": 194,
+        "listings": 116,
+        "project_ids": [
+          "52aa6828632f64d12e38e10057b55443",
+          "7290c608b6387912461673790866b321",
+          "935310179d99f3f1e6c0a9f2440bd0a2",
+          "a92f2edcc3dc1f8ed89e266062f1291b",
+          "aa293b4e32912585983a1403c1afc123",
+          "263a650001d8038a4ecd53984db198ac",
+          "659b96a70e35553c6c90ec974d3a9430",
+          "9a36fe9137eddce8e42d5dfc4889ae14",
+          "3a0145928561407052a234a5edd3a91a",
+          "82d4c2c0047d5c7fc13a4e32830a63d4",
+          "e3f4a79d50420f616b7d225e86f8e613",
+          "8596afed83f12982254798853635ce9c",
+          "45e47aadbbc888c2344f2d37a86d055c",
+          "8c4a3bfe1194af3ce239069858612376",
+          "f390593d55e73ea20eb3460cb5046f35",
+          "223366666f9e2e8bda4c05ff4b33c825",
+          "e1fa3e253b8aefac5b7ef26044d9f00b",
+          "8f6044ced4b38037ea0dfd85ff449a8e",
+          "6e29a8577a6d55ec66ccc22608c33b8b",
+          "2f4839fd1406970faf9ca12f7db937a7"
+        ]
+      }
+    },
+    {
+      "timestamp": "2025-11-06T17:58:06.585895",
+      "user": "What's the average price for units between 1000-1200 sqft in District 15?",
+      "assistant": "Error generating response: Parameter validation failed:\nInvalid type for parameter modelId, value: <utils.hybrid_search.HybridSearch object at 0x000002125974F980>, type: <class 'utils.hybrid_search.HybridSearch'>, valid types: <class 'str'>",
+      "metadata": {
+        "projects_found": 20,
+        "transactions": 0,
+        "listings": 116,
+        "project_ids": [
+          "52aa6828632f64d12e38e10057b55443",
+          "7290c608b6387912461673790866b321",
+          "935310179d99f3f1e6c0a9f2440bd0a2",
+          "a92f2edcc3dc1f8ed89e266062f1291b",
+          "aa293b4e32912585983a1403c1afc123",
+          "263a650001d8038a4ecd53984db198ac",
+          "659b96a70e35553c6c90ec974d3a9430",
+          "9a36fe9137eddce8e42d5dfc4889ae14",
+          "3a0145928561407052a234a5edd3a91a",
+          "82d4c2c0047d5c7fc13a4e32830a63d4",
+          "e3f4a79d50420f616b7d225e86f8e613",
+          "8596afed83f12982254798853635ce9c",
+          "45e47aadbbc888c2344f2d37a86d055c",
+          "8c4a3bfe1194af3ce239069858612376",
+          "f390593d55e73ea20eb3460cb5046f35",
+          "223366666f9e2e8bda4c05ff4b33c825",
+          "e1fa3e253b8aefac5b7ef26044d9f00b",
+          "8f6044ced4b38037ea0dfd85ff449a8e",
+          "6e29a8577a6d55ec66ccc22608c33b8b",
+          "2f4839fd1406970faf9ca12f7db937a7"
+        ]
+      }
+    },
+    {
+      "timestamp": "2025-11-06T17:58:12.498042",
+      "user": "What are the last 5 sale transactions at Duo?",
+      "assistant": "Error generating response: Parameter validation failed:\nInvalid type for parameter modelId, value: <utils.hybrid_search.HybridSearch object at 0x000002125974F980>, type: <class 'utils.hybrid_search.HybridSearch'>, valid types: <class 'str'>",
+      "metadata": {
+        "projects_found": 5,
+        "transactions": 39,
+        "listings": 20,
+        "project_ids": [
+          "132de8de6faf2ee586c581fe9d35db3d",
+          "bd301eb3a11a898118b4fe7c086bceb7",
+          "ad8580320ed1341cad78e553c0bdb214",
+          "d54d22d983152820c18ee7ccb98416e6",
+          "9524550a0885069b4dc87b9949f04bbb"
+        ]
+      }
+    },
+    {
+      "timestamp": "2025-11-06T17:58:13.873990",
+      "user": "Show me transactions for 634 Woodland",
+      "assistant": "Error generating response: Parameter validation failed:\nInvalid type for parameter modelId, value: <utils.hybrid_search.HybridSearch object at 0x000002125974F980>, type: <class 'utils.hybrid_search.HybridSearch'>, valid types: <class 'str'>",
+      "metadata": {
+        "projects_found": 5,
+        "transactions": 39,
+        "listings": 20,
+        "project_ids": [
+          "132de8de6faf2ee586c581fe9d35db3d",
+          "9524550a0885069b4dc87b9949f04bbb",
+          "ad8580320ed1341cad78e553c0bdb214",
+          "bd301eb3a11a898118b4fe7c086bceb7",
+          "d54d22d983152820c18ee7ccb98416e6"
+        ]
+      }
+    },
+    {
+      "timestamp": "2025-11-06T17:58:20.987203",
+      "user": "What is the price trend for The Interlace over the last 3 years?",
+      "assistant": "Error generating response: Parameter validation failed:\nInvalid type for parameter modelId, value: <utils.hybrid_search.HybridSearch object at 0x000002125974F980>, type: <class 'utils.hybrid_search.HybridSearch'>, valid types: <class 'str'>",
+      "metadata": {
+        "projects_found": 1,
+        "transactions": 15,
+        "listings": 20,
+        "project_ids": [
+          "dc1b20f2ac57e72b91d88efd0e5932ae"
+        ]
+      }
+    },
+    {
+      "timestamp": "2025-11-06T17:58:25.798267",
+      "user": "What is the most recent transaction (sale or rent) for Marina One Residences?",
+      "assistant": "Error generating response: Parameter validation failed:\nInvalid type for parameter modelId, value: <utils.hybrid_search.HybridSearch object at 0x000002125974F980>, type: <class 'utils.hybrid_search.HybridSearch'>, valid types: <class 'str'>",
+      "metadata": {
+        "projects_found": 20,
+        "transactions": 18,
+        "listings": 60,
+        "project_ids": [
+          "ae5827dbb2a78e5418c501fbf04c3d65",
+          "416451efcef3135a4a000fcbe0cbd759",
+          "e07c2d6638377de3f660163631f3e899",
+          "f9d6890da50f8aba7f4425dc6b159871",
+          "644fe9b5031ceb209f34a8eb3ffe2f92",
+          "420b1d066ded00c45a6e88d3fb597238",
+          "e5655f9670f37f4e97e91a66a2fc6d19",
+          "191810ca67cdb553cabfa920a55dd031",
+          "6e7d37788241a0cb0840987a32a1ba12",
+          "07cf0a91f2ceac68cd656a7129380a82",
+          "0c769eb4412385b029e370477871c714",
+          "1e58976eb9ed05e4b45c7f2d50d9b691",
+          "079b472e88044d2fcc16bdb3ca653a96",
+          "858ca4b692a86cfbe33d39b08316a036",
+          "404565876afcf9ca7a379101ff4c32f2",
+          "17c0d6e160da7a07db638787e9d6d504",
+          "58ce3062f6300547c41fe0d5e0f6f686",
+          "5aea369b5a3ee8c8ff9b640c1e8ead9e",
+          "bacab8fdad3488603115103ca21e9922",
+          "c3c1351af16439bbca6e1029bfe27268"
+        ]
+      }
+    },
+    {
+      "timestamp": "2025-11-06T17:58:33.525541",
+      "user": "List all resale HDB flats in Ang Mo Kio with transactions under $450,000 in the last 6 months",
+      "assistant": "Error generating response: Parameter validation failed:\nInvalid type for parameter modelId, value: <utils.hybrid_search.HybridSearch object at 0x000002125974F980>, type: <class 'utils.hybrid_search.HybridSearch'>, valid types: <class 'str'>",
+      "metadata": {
+        "projects_found": 20,
+        "transactions": 30,
+        "listings": 148,
+        "project_ids": [
+          "e9fb44bd795b77b72631c8a7ad8b63c0",
+          "0eec20779783f849f16beda1f10d5434",
+          "178a7f22a17d2ee91cdfbe41d2aba12b",
+          "3e611f80833424ee68cdde820f3bcb82",
+          "ceca83fc8f94419ce036da1043735e11",
+          "04df26a915c54dd67bd7c05b2aa0ec66",
+          "f12cf4f12f867ddbd12eb31601880808",
+          "08fb734d3c653ec35adc0a6b609dd4c2",
+          "0813f16e8ea9b64180aacf1fdf962881",
+          "8ad8ece9590eaf0be795226497adf416",
+          "f34d1de0ab4aeacb79aa2e44302d0d20",
+          "a40f2407efd3b986df71798cb61ce8a2",
+          "8eed32c6db4747bb688f027e7e144619",
+          "1e9d5a34d0e14103ad9498641ca03e3f",
+          "920b69c8774f818f47ece1b2cb95c013",
+          "40966546f8903ba2210d3d9ab0c57b35",
+          "418db9182f5550bf8af729901b4bec90",
+          "b1273041979dc3cf7ef0c3bcb14cc7ee",
+          "02b77618f9f2655451306ccd53622503",
+          "1082750b2556cf3184813606d7b75f50"
+        ]
+      }
+    },
+    {
+      "timestamp": "2025-11-06T17:58:38.050174",
+      "user": "What is the floorplan of The Continuum #07-46?",
+      "assistant": "Error generating response: Parameter validation failed:\nInvalid type for parameter modelId, value: <utils.hybrid_search.HybridSearch object at 0x000002125974F980>, type: <class 'utils.hybrid_search.HybridSearch'>, valid types: <class 'str'>",
+      "metadata": {
+        "projects_found": 5,
+        "transactions": 1,
+        "listings": 52,
+        "project_ids": [
+          "be1a859926b830be733af88dff4560e9",
+          "a94166775228cba864d8b15d7dff5d0a",
+          "2297c3b3f9ed4d19a15fe3cefd0ca4b1",
+          "629aa329f2b797b1e460380518739e85",
+          "bbae64c6af6c72e03491efe49d6b080a"
+        ]
+      }
+    },
+    {
+      "timestamp": "2025-11-06T17:58:47.660538",
+      "user": "Compare the transaction volumes and average prices of 1-bedroom units in D09, D10, and D11 over the last 12 months",
+      "assistant": "Error generating response: Parameter validation failed:\nInvalid type for parameter modelId, value: <utils.hybrid_search.HybridSearch object at 0x000002125974F980>, type: <class 'utils.hybrid_search.HybridSearch'>, valid types: <class 'str'>",
+      "metadata": {
+        "projects_found": 18,
+        "transactions": 119,
+        "listings": 80,
+        "project_ids": [
+          "34428b6ec4f5ab8d52e7810650b325fb",
+          "13b4a4c2c0f5ae0ff0189ade351d2fb2",
+          "fa4f9cc5ee0fa72892f175b4721ef329",
+          "a85883fd543b3c200e0e8da9fd4f5118",
+          "f3329c483814470931d65f036db1965c",
+          "a1603fc858c0ba2428054412aff89273",
+          "58ce3062f6300547c41fe0d5e0f6f686",
+          "b9846c3f7db45093db25a76dad2685d8",
+          "687911fc9b0f92c19de5768e3713fe11",
+          "5ddd1469aae50f8ca2705be65d4ba50b",
+          "654b7e3fc608125fd0546c36211afd44",
+          "b6d8da222f294056e18a918dc8d65e75",
+          "277b54b92be66789531e21ddb060888e",
+          "e96643f020b0cd3822708397b4172ffc",
+          "117cd464011348d7b5661595f84a29ed",
+          "1c1c8d86c2ebbd3402ac39e3fe0fc3e1",
+          "8393a278c44b9a69e56e481c19bacc62",
+          "ab72d0fa6b6736758b237f0fe6eda74f"
+        ]
+      }
+    },
+    {
+      "timestamp": "2025-11-06T17:58:54.189328",
+      "user": "What's the average per square foot price for freehold properties in District 10?",
+      "assistant": "Error generating response: Parameter validation failed:\nInvalid type for parameter modelId, value: <utils.hybrid_search.HybridSearch object at 0x000002125974F980>, type: <class 'utils.hybrid_search.HybridSearch'>, valid types: <class 'str'>",
+      "metadata": {
+        "projects_found": 20,
+        "transactions": 38,
+        "listings": 238,
+        "project_ids": [
+          "027c18486fa30c394d5cef70cccdc831",
+          "b3a2c3bf139fafa69c6b492960777bd1",
+          "62635a072ec4ded20db9433cd446ba42",
+          "a7376160619e748139ef06eb1da97904",
+          "204212714e4cf68ec0a18ca19f48efd5",
+          "dabb0523c28c507495010d5a2369a52b",
+          "a287682914e2f3d67f73fa8265339e3f",
+          "35865f526fc2ac7e6329952ab16befc4",
+          "a0250a931c3b4a358aaa4e61cc6b57dc",
+          "577f73f3577bf45878311989e49022b3",
+          "9c98544f54b5dece067b1e06c4e6fc69",
+          "5307e58f02e4623ba697db180a990135",
+          "e3baccef326e8bae8f072773fcf95f8a",
+          "236126e097416ea073e83f843297e7d3",
+          "dc8e07ca74dd85d7fab4a48ab1aaf4fe",
+          "f3329c483814470931d65f036db1965c",
+          "0f6caf4aa707d5cc1d2fefa95ba0e94a",
+          "9b495603cfa17b616f09a6ed79f35674",
+          "94bfb8a4c676e62bb3a8f42978624f41",
+          "e0b5ebc521eaa49b2419fd733b51950d"
+        ]
+      }
+    },
+    {
+      "timestamp": "2025-11-06T17:58:55.481786",
+      "user": "Which units at Treasure at Tampines were rented out in April 2025 and at what monthly rent?",
+      "assistant": "Error generating response: Parameter validation failed:\nInvalid type for parameter modelId, value: <utils.hybrid_search.HybridSearch object at 0x000002125974F980>, type: <class 'utils.hybrid_search.HybridSearch'>, valid types: <class 'str'>",
+      "metadata": {
+        "projects_found": 20,
+        "transactions": 38,
+        "listings": 238,
+        "project_ids": [
+          "027c18486fa30c394d5cef70cccdc831",
+          "0f6caf4aa707d5cc1d2fefa95ba0e94a",
+          "204212714e4cf68ec0a18ca19f48efd5",
+          "236126e097416ea073e83f843297e7d3",
+          "35865f526fc2ac7e6329952ab16befc4",
+          "5307e58f02e4623ba697db180a990135",
+          "577f73f3577bf45878311989e49022b3",
+          "62635a072ec4ded20db9433cd446ba42",
+          "94bfb8a4c676e62bb3a8f42978624f41",
+          "9b495603cfa17b616f09a6ed79f35674",
+          "9c98544f54b5dece067b1e06c4e6fc69",
+          "a0250a931c3b4a358aaa4e61cc6b57dc",
+          "a287682914e2f3d67f73fa8265339e3f",
+          "a7376160619e748139ef06eb1da97904",
+          "b3a2c3bf139fafa69c6b492960777bd1",
+          "dabb0523c28c507495010d5a2369a52b",
+          "dc8e07ca74dd85d7fab4a48ab1aaf4fe",
+          "e0b5ebc521eaa49b2419fd733b51950d",
+          "e3baccef326e8bae8f072773fcf95f8a",
+          "f3329c483814470931d65f036db1965c"
+        ]
+      }
+    },
+    {
+      "timestamp": "2025-11-06T17:59:00.776974",
+      "user": "What are the latest transactions for new launch projects in District 15?",
+      "assistant": "Error generating response: Parameter validation failed:\nInvalid type for parameter modelId, value: <utils.hybrid_search.HybridSearch object at 0x000002125974F980>, type: <class 'utils.hybrid_search.HybridSearch'>, valid types: <class 'str'>",
+      "metadata": {
+        "projects_found": 5,
+        "transactions": 60,
+        "listings": 98,
+        "project_ids": [
+          "f33adf519b228d3eb6b1bcb21cba0518",
+          "91bc92191f2c31c453b61dca10c47d23",
+          "204212714e4cf68ec0a18ca19f48efd5",
+          "ea80cec3fdce1ed96fd85ec6b9f648d7",
+          "1e71df966690037c7a37bf8c8c9520f3"
+        ]
+      }
+    },
+    {
+      "timestamp": "2025-11-06T17:59:07.946620",
+      "user": "What is the unit mix of Cavendish Park?",
+      "assistant": "Error generating response: Parameter validation failed:\nInvalid type for parameter modelId, value: <utils.hybrid_search.HybridSearch object at 0x000002125974F980>, type: <class 'utils.hybrid_search.HybridSearch'>, valid types: <class 'str'>",
+      "metadata": {
+        "projects_found": 5,
+        "transactions": 35,
+        "listings": 40,
+        "project_ids": [
+          "3c2353fc823d0640737b25faa37ca284",
+          "6fe88fe39f2499118ded61fe50c21240",
+          "e6cfd8068977d913ad3687e08535754f",
+          "c9092d84aa7b6ced0ffac9f28f2e10eb",
+          "855e3b7169228f8fcc9e1192ba13a8e8"
+        ]
+      }
+    },
+    {
+      "timestamp": "2025-11-06T17:59:12.365569",
+      "user": "Show me rent transactions in CCR",
+      "assistant": "Error generating response: Parameter validation failed:\nInvalid type for parameter modelId, value: <utils.hybrid_search.HybridSearch object at 0x000002125974F980>, type: <class 'utils.hybrid_search.HybridSearch'>, valid types: <class 'str'>",
+      "metadata": {
+        "projects_found": 5,
+        "transactions": 58,
+        "listings": 26,
+        "project_ids": [
+          "cc8a76419bf365493f4ae3e2f56a736c",
+          "9e3704045b2a7a8dc5a730a130116f37",
+          "c58f4abbc5e2f92f592b3be4d48f3b18",
+          "79d076adcf09ed2d9d98f231bc04f804",
+          "3e04f3e7cc93c25c10c4a1971da29481"
+        ]
+      }
+    },
+    {
+      "timestamp": "2025-11-06T17:59:17.339975",
+      "user": "Give me all transactions for Stirling Residences from floors 30 and above",
+      "assistant": "Error generating response: Parameter validation failed:\nInvalid type for parameter modelId, value: <utils.hybrid_search.HybridSearch object at 0x000002125974F980>, type: <class 'utils.hybrid_search.HybridSearch'>, valid types: <class 'str'>",
+      "metadata": {
+        "projects_found": 20,
+        "transactions": 31,
+        "listings": 69,
+        "project_ids": [
+          "5388d86ab6b668dd9d72559059adf0a5",
+          "fdfdbf4f5dfc8b1e55008dd25d349183",
+          "21b6ddcfd8c2f3350568a04a4371531b",
+          "d1af3fbb1d8a310b06ce358d7117b82e",
+          "23b639495b4f4cd39d3c05c14eef5501",
+          "e82da64ff04251b8968004d6c584cbfa",
+          "98b9858fe3f5611a8ae3d5067b813d01",
+          "c7913a3bb86cfd361f5dfa2d6e15b287",
+          "e63cc7788d3c30c759e55070b748a6a3",
+          "e7059f07eb12f467307d0fa6e25a9f1a",
+          "4f9c573828394fdc9971f4e5d2cd8504",
+          "f62faf7e0096a1a71bb87a854e2e6499",
+          "a3b148f2e9f8c2246cd5d93bbd558f2f",
+          "bd23aecbca6308702a00d672a21e5ed8",
+          "9ca7132e6c239ed6ff3b428be6b1660e",
+          "0b26c17ff65753ebfc222a904cc5a13b",
+          "e030f21d31ec9e987db4298519f1fb68",
+          "b8e0f7df0501ab26de9e38ece578eff1",
+          "e9c635026ee5fef6b96722be99e189e3",
+          "386d8a508374e88c2957287317ef680f"
+        ]
+      }
+    },
+    {
+      "timestamp": "2025-11-06T17:59:24.656945",
+      "user": "Show me transactions for penthouses in District 9",
+      "assistant": "Error generating response: Parameter validation failed:\nInvalid type for parameter modelId, value: <utils.hybrid_search.HybridSearch object at 0x000002125974F980>, type: <class 'utils.hybrid_search.HybridSearch'>, valid types: <class 'str'>",
+      "metadata": {
+        "projects_found": 5,
+        "transactions": 60,
+        "listings": 100,
+        "project_ids": [
+          "277b54b92be66789531e21ddb060888e",
+          "e96643f020b0cd3822708397b4172ffc",
+          "117cd464011348d7b5661595f84a29ed",
+          "1c1c8d86c2ebbd3402ac39e3fe0fc3e1",
+          "8393a278c44b9a69e56e481c19bacc62"
+        ]
+      }
+    },
+    {
+      "timestamp": "2025-11-06T17:59:30.690430",
+      "user": "Show the most expensive landed property transaction in Bukit Timah this year",
+      "assistant": "Error generating response: Parameter validation failed:\nInvalid type for parameter modelId, value: <utils.hybrid_search.HybridSearch object at 0x000002125974F980>, type: <class 'utils.hybrid_search.HybridSearch'>, valid types: <class 'str'>",
+      "metadata": {
+        "projects_found": 20,
+        "transactions": 132,
+        "listings": 65,
+        "project_ids": [
+          "cb75c890737d6b6aa275cebce5148934",
+          "b153d0e4c4bd61f51a356644284f9001",
+          "c042c6027027877c979f80d8ce47620b",
+          "2c619bd6a2dd86c08d1502be9a6b6eb4",
+          "de9132bc7a71838aea9b87fc00e2c872",
+          "a7cfee6f637650eb04a2b9d4d54362c1",
+          "c65dcfdb8a6744c7c54674ad41cd7b8b",
+          "f63dda9670c5b4d976c016a7b3afeb0a",
+          "466e602073c5e0f121978ccde5e6c0ea",
+          "87f082c67a639a251b5c069cf79e12fa",
+          "f946a41991ae3f20d99799da81c7bed4",
+          "8772f5557c3f978b175bb6c3c9cb6e18",
+          "94ab72ab6473b87b42a5b5efe4cd2064",
+          "45ab7d79646930c927bd688a72f99267",
+          "cf1d885edb6024fdcc56754ff6363005",
+          "68d99353646263d0a6f463427e5e7d84",
+          "1f8b0f80046166e7ce3686c2a52ce2c7",
+          "43c4ad25eb8a57685a966f8773ffc98b",
+          "315cf951b0e3cfd55767b7599294c190",
+          "51df096a9b7067dadc4511351537e848"
+        ]
+      }
+    },
+    {
+      "timestamp": "2025-11-06T17:59:35.488328",
+      "user": "Show me transactions for units with sea view in East Coast",
+      "assistant": "Error generating response: Parameter validation failed:\nInvalid type for parameter modelId, value: <utils.hybrid_search.HybridSearch object at 0x000002125974F980>, type: <class 'utils.hybrid_search.HybridSearch'>, valid types: <class 'str'>",
+      "metadata": {
+        "projects_found": 5,
+        "transactions": 45,
+        "listings": 21,
+        "project_ids": [
+          "9cbdcc76a55b1d8a08c7d404ebf31aef",
+          "f90d3b8bf47b7829c8b1e0981a552952",
+          "0a4c9cd6a68a120926d263422e0a5b85",
+          "53a1c1bee2f705feb01f187c57396372",
+          "7642173723fe5b6c00a1099b1ace994b"
+        ]
+      }
+    },
+    {
+      "timestamp": "2025-11-06T17:59:40.973788",
+      "user": "Compare The Sail and One Shenton in past 3 years",
+      "assistant": "Error generating response: Parameter validation failed:\nInvalid type for parameter modelId, value: <utils.hybrid_search.HybridSearch object at 0x000002125974F980>, type: <class 'utils.hybrid_search.HybridSearch'>, valid types: <class 'str'>",
+      "metadata": {
+        "projects_found": 10,
+        "transactions": 30,
+        "listings": 120,
+        "project_ids": [
+          "a94554dbe49c4156d311fdcd003befa9",
+          "da89affe6deb7de64e06c9176630eeab",
+          "6a55918361e06cde853ec70daacdaa7b",
+          "4704a32c523a1bb0927d026315c2eb16",
+          "97113b9561c609d32004c3ace0dd16a1",
+          "fd63c19226d1b060cc8777e4f7c14e5a",
+          "600ea084fce52e0707f9db49447737b1",
+          "2feb0a5b59e8245797900a86361962ce",
+          "8dc1c60655807e7833d3026d61b2c5bf",
+          "644fe9b5031ceb209f34a8eb3ffe2f92"
+        ]
+      }
+    },
+    {
+      "timestamp": "2025-11-06T17:59:44.182359",
+      "user": "Show me transactions with price below $1.5M in District 19",
+      "assistant": "Error generating response: Parameter validation failed:\nInvalid type for parameter modelId, value: <utils.hybrid_search.HybridSearch object at 0x000002125974F980>, type: <class 'utils.hybrid_search.HybridSearch'>, valid types: <class 'str'>",
+      "metadata": {
+        "projects_found": 5,
+        "transactions": 53,
+        "listings": 0,
+        "project_ids": [
+          "353bb7fd5a533d003238766e906df436",
+          "13d403c02c591f7844b6a39535d3d9ba",
+          "1644b019dc38bd18244818a9288b9c56",
+          "c15a5e6a37344b92c7b6953c84e63c71",
+          "4d4eff92d79ef79abbe1d41a6a2fba75"
+        ]
+      }
+    },
+    {
+      "timestamp": "2025-11-06T17:59:50.289121",
+      "user": "What was the average transacted PSF for EC units in Yishun in the past 12 months?",
+      "assistant": "Error generating response: Parameter validation failed:\nInvalid type for parameter modelId, value: <utils.hybrid_search.HybridSearch object at 0x000002125974F980>, type: <class 'utils.hybrid_search.HybridSearch'>, valid types: <class 'str'>",
+      "metadata": {
+        "projects_found": 9,
+        "transactions": 33,
+        "listings": 100,
+        "project_ids": [
+          "8348fbf0f324a46e081c04e769cee671",
+          "57f612e3c9ae54c0323bdc645077ecf3",
+          "99ebe84aac2d4c214c7236a8d206f493",
+          "0454685671d13508dc2ff1fb302c5b46",
+          "a148564549d434800a7b242dad696f7c",
+          "420b1d066ded00c45a6e88d3fb597238",
+          "c82a406dfb8d5a21c76c0d010a540388",
+          "6ff6afa4226913a54c8fdcfc984e3e96",
+          "deb9cb63f32476bffc6563735d3b1dd7"
+        ]
+      }
+    },
+    {
+      "timestamp": "2025-11-06T17:59:57.709902",
+      "user": "Compare The Sail and Eight River Suites",
+      "assistant": "Error generating response: Parameter validation failed:\nInvalid type for parameter modelId, value: <utils.hybrid_search.HybridSearch object at 0x000002125974F980>, type: <class 'utils.hybrid_search.HybridSearch'>, valid types: <class 'str'>",
+      "metadata": {
+        "projects_found": 20,
+        "transactions": 15,
+        "listings": 160,
+        "project_ids": [
+          "a94554dbe49c4156d311fdcd003befa9",
+          "da89affe6deb7de64e06c9176630eeab",
+          "6a55918361e06cde853ec70daacdaa7b",
+          "4704a32c523a1bb0927d026315c2eb16",
+          "97113b9561c609d32004c3ace0dd16a1",
+          "fd63c19226d1b060cc8777e4f7c14e5a",
+          "600ea084fce52e0707f9db49447737b1",
+          "2feb0a5b59e8245797900a86361962ce",
+          "8dc1c60655807e7833d3026d61b2c5bf",
+          "644fe9b5031ceb209f34a8eb3ffe2f92",
+          "e13279b1a6ab6775d22e96705b581e86",
+          "17c0d6e160da7a07db638787e9d6d504",
+          "2d125b51ddb3637bf6d61c309ee357a5",
+          "1d7a2644743b972212cfeac7b34c84db",
+          "ca9383a0f0e4d63765d6c4666221dd0f",
+          "76de441f70208097115f5cb704d42442",
+          "b599553510019b816f2c949ecd060e42",
+          "3884b6e11dd3a6d844127005f4987f73",
+          "277b54b92be66789531e21ddb060888e",
+          "a43349f5eb78fcdd81327ef80311b7e7"
+        ]
+      }
+    },
+    {
+      "timestamp": "2025-11-06T18:00:02.622048",
+      "user": "What's the price difference between high floor and low floor units in District 9?",
+      "assistant": "Error generating response: Parameter validation failed:\nInvalid type for parameter modelId, value: <utils.hybrid_search.HybridSearch object at 0x000002125974F980>, type: <class 'utils.hybrid_search.HybridSearch'>, valid types: <class 'str'>",
+      "metadata": {
+        "projects_found": 20,
+        "transactions": 109,
+        "listings": 58,
+        "project_ids": [
+          "e3422379abc07fb7ab7d6d093f1861de",
+          "cc72258911dab9aee7d2249bc12fd495",
+          "2cba8bc9af93ea32282cff83f42fac21",
+          "b873698a4c166a170bdcc6714173a16c",
+          "df98099b1e7d38d259ac1dc023373768",
+          "0f7466dbf03bf604a5abf3c0d439afb5",
+          "19ebdcca4996a373dc5197ca1c9dcba5",
+          "2eec3b6045342cd9ddb8784b2abca1e8",
+          "7c479761555a69014e8dbf46727f2d4e",
+          "4f59bff8053f3d099dedc45c283990ed",
+          "e74034fb46527ccd535e01c1269ca945",
+          "ef29bbb128282790c01fbd6446948a55",
+          "55c7798dce0ed7efb6c35f8640fdd294",
+          "44358595ea5ef6a2480829b838c4aad0",
+          "70ee6deb6fd64fc6ef0105ae4b53fb1e",
+          "bf3aa96eb93488238b31e2f233d53d6b",
+          "c87aed516cd68749ee512bae273cfeb2",
+          "1d97171d592d12214d2dd3547eaa0cf0",
+          "aef7ca29fe17dd612f33d4e8bb7d1d52",
+          "1372a7ee2251bf90836ef5c4660f658c"
+        ]
+      }
+    },
+    {
+      "timestamp": "2025-11-06T18:00:08.049136",
+      "user": "How many transactions occurred for 4-room HDB flats in Punggol in 2024?",
+      "assistant": "Error generating response: Parameter validation failed:\nInvalid type for parameter modelId, value: <utils.hybrid_search.HybridSearch object at 0x000002125974F980>, type: <class 'utils.hybrid_search.HybridSearch'>, valid types: <class 'str'>",
+      "metadata": {
+        "projects_found": 5,
+        "transactions": 75,
+        "listings": 100,
+        "project_ids": [
+          "31c5f512cd285210b6dd107441a5c7a7",
+          "1d4e5359d9b37d581d15630019a9ee30",
+          "03b55be5df445c69394e04075a7364cc",
+          "8ca716a4c41a1413b1093c78f1639bcc",
+          "0ecbce2d809fe026a5c50795825c4c10"
+        ]
+      }
+    },
+    {
+      "timestamp": "2025-11-06T18:00:13.781647",
+      "user": "Was there any resale transaction for Pinnacle @ Duxton over $1.3 million in 2023?",
+      "assistant": "Error generating response: Parameter validation failed:\nInvalid type for parameter modelId, value: <utils.hybrid_search.HybridSearch object at 0x000002125974F980>, type: <class 'utils.hybrid_search.HybridSearch'>, valid types: <class 'str'>",
+      "metadata": {
+        "projects_found": 2,
+        "transactions": 19,
+        "listings": 40,
+        "project_ids": [
+          "4ace8a515c3ac3d025191e4a53091187",
+          "0c2eec8a6d7ffb23b404b5c1c0797821"
+        ]
+      }
+    },
+    {
+      "timestamp": "2025-11-06T18:00:22.312708",
+      "user": "What are the latest sales transactions for Queen's Peak condo?",
+      "assistant": "Error generating response: Parameter validation failed:\nInvalid type for parameter modelId, value: <utils.hybrid_search.HybridSearch object at 0x000002125974F980>, type: <class 'utils.hybrid_search.HybridSearch'>, valid types: <class 'str'>",
+      "metadata": {
+        "projects_found": 5,
+        "transactions": 45,
+        "listings": 80,
+        "project_ids": [
+          "1626dea824cca227f3de7d720d4b2d4f",
+          "12c8d960b4784615baaca1796422db77",
+          "a5681557d01d516f0ed75e711bd764a2",
+          "c118f2349ec14a4676bcfacaa8478bfc",
+          "9d39c53c5a9f5b2e861b8760c1547071"
+        ]
+      }
+    },
+    {
+      "timestamp": "2025-11-06T18:00:26.614873",
+      "user": "What bedroom types are there in Pinnacle @ Duxton?",
+      "assistant": "Error generating response: Parameter validation failed:\nInvalid type for parameter modelId, value: <utils.hybrid_search.HybridSearch object at 0x000002125974F980>, type: <class 'utils.hybrid_search.HybridSearch'>, valid types: <class 'str'>",
+      "metadata": {
+        "projects_found": 5,
+        "transactions": 30,
+        "listings": 32,
+        "project_ids": [
+          "4ace8a515c3ac3d025191e4a53091187",
+          "9c174b1e421ec693793c074bbcf46fe7",
+          "09eccf9922319f5fe34ab20c23ac4647",
+          "5752fc209d8ffdd34a2fda8d2d8ae34b",
+          "005ad28a2c593af8aec63e20e3cfc6f1"
+        ]
+      }
+    },
+    {
+      "timestamp": "2025-11-06T18:00:35.667323",
+      "user": "What is the real tower of 5 Leedon Heights?",
+      "assistant": "Error generating response: Parameter validation failed:\nInvalid type for parameter modelId, value: <utils.hybrid_search.HybridSearch object at 0x000002125974F980>, type: <class 'utils.hybrid_search.HybridSearch'>, valid types: <class 'str'>",
+      "metadata": {
+        "projects_found": 5,
+        "transactions": 15,
+        "listings": 60,
+        "project_ids": [
+          "354edb21a50aa64abe3d3130219d3f24",
+          "26f462961e36d4bc9cb1ec3a62e49404",
+          "13b4a4c2c0f5ae0ff0189ade351d2fb2",
+          "21f60c46597b84112f34b216aac95203",
+          "5ed929968258f19f4a73fdc0c0d69f6c"
+        ]
+      }
+    },
+    {
+      "timestamp": "2025-11-06T18:00:38.951347",
+      "user": "Show me subsale transactions in 2023",
+      "assistant": "Error generating response: Parameter validation failed:\nInvalid type for parameter modelId, value: <utils.hybrid_search.HybridSearch object at 0x000002125974F980>, type: <class 'utils.hybrid_search.HybridSearch'>, valid types: <class 'str'>",
+      "metadata": {
+        "projects_found": 0,
+        "transactions": 0,
+        "listings": 0,
+        "project_ids": []
+      }
+    },
+    {
+      "timestamp": "2025-11-06T18:00:43.583561",
+      "user": "Compare leasehold vs freehold prices in District 15",
+      "assistant": "Error generating response: Parameter validation failed:\nInvalid type for parameter modelId, value: <utils.hybrid_search.HybridSearch object at 0x000002125974F980>, type: <class 'utils.hybrid_search.HybridSearch'>, valid types: <class 'str'>",
+      "metadata": {
+        "projects_found": 20,
+        "transactions": 147,
+        "listings": 116,
+        "project_ids": [
+          "52aa6828632f64d12e38e10057b55443",
+          "7290c608b6387912461673790866b321",
+          "935310179d99f3f1e6c0a9f2440bd0a2",
+          "a92f2edcc3dc1f8ed89e266062f1291b",
+          "aa293b4e32912585983a1403c1afc123",
+          "263a650001d8038a4ecd53984db198ac",
+          "659b96a70e35553c6c90ec974d3a9430",
+          "9a36fe9137eddce8e42d5dfc4889ae14",
+          "3a0145928561407052a234a5edd3a91a",
+          "82d4c2c0047d5c7fc13a4e32830a63d4",
+          "e3f4a79d50420f616b7d225e86f8e613",
+          "8596afed83f12982254798853635ce9c",
+          "45e47aadbbc888c2344f2d37a86d055c",
+          "8c4a3bfe1194af3ce239069858612376",
+          "f390593d55e73ea20eb3460cb5046f35",
+          "223366666f9e2e8bda4c05ff4b33c825",
+          "e1fa3e253b8aefac5b7ef26044d9f00b",
+          "8f6044ced4b38037ea0dfd85ff449a8e",
+          "6e29a8577a6d55ec66ccc22608c33b8b",
+          "2f4839fd1406970faf9ca12f7db937a7"
+        ]
+      }
+    },
+    {
+      "timestamp": "2025-11-06T18:00:52.039330",
+      "user": "What is the latest transacted price for Normanton Park #08-08?",
+      "assistant": "Error generating response: Parameter validation failed:\nInvalid type for parameter modelId, value: <utils.hybrid_search.HybridSearch object at 0x000002125974F980>, type: <class 'utils.hybrid_search.HybridSearch'>, valid types: <class 'str'>",
+      "metadata": {
+        "projects_found": 5,
+        "transactions": 3,
+        "listings": 40,
+        "project_ids": [
+          "855e3b7169228f8fcc9e1192ba13a8e8",
+          "d558b6b94f0f2be31c92c4f11126a639",
+          "dc8e07ca74dd85d7fab4a48ab1aaf4fe",
+          "4a7f82d637dd6dfb05e176595ea09dcb",
+          "a202fc2834fc0257ac04cc682b185fd5"
+        ]
+      }
+    },
+    {
+      "timestamp": "2025-11-06T18:00:56.252779",
+      "user": "What's the rental yield of 1 Tampines Lane?",
+      "assistant": "Error generating response: Parameter validation failed:\nInvalid type for parameter modelId, value: <utils.hybrid_search.HybridSearch object at 0x000002125974F980>, type: <class 'utils.hybrid_search.HybridSearch'>, valid types: <class 'str'>",
+      "metadata": {
+        "projects_found": 5,
+        "transactions": 49,
+        "listings": 0,
+        "project_ids": [
+          "bb67b66013196ffe9794883f2c4217dc",
+          "b24738500c3a81510432c30eeab7a3ca",
+          "2ec9344920838857e083b7eb8010ad37",
+          "3b773f2c6301763fd173f4ede0248f43",
+          "c61e50745dcfe10d3b5d8ed10f370631"
+        ]
+      }
+    },
+    {
+      "timestamp": "2025-11-06T18:01:06.962572",
+      "user": "Show me the most expensive transaction in The Interlace in 2023",
+      "assistant": "Error generating response: Parameter validation failed:\nInvalid type for parameter modelId, value: <utils.hybrid_search.HybridSearch object at 0x000002125974F980>, type: <class 'utils.hybrid_search.HybridSearch'>, valid types: <class 'str'>",
+      "metadata": {
+        "projects_found": 20,
+        "transactions": 137,
+        "listings": 120,
+        "project_ids": [
+          "dc1b20f2ac57e72b91d88efd0e5932ae",
+          "96720177efe000d82b08730737d68743",
+          "9549500c274d754a9c986bd7c640f823",
+          "e60fc94a3cd39e4817334edcf05dccd8",
+          "4c7f52724e9e0c3599bc2d7930b6c863",
+          "8393a278c44b9a69e56e481c19bacc62",
+          "83fc29c5eddbd8e10d7a9557606e302d",
+          "d2b46b75f359cac10bacaf7a8d778419",
+          "b905f1effdae73701d9bb4d928836236",
+          "f83e4e8109432b70e831b02eda288f7b",
+          "7faac08a8d5eba326553517708195b04",
+          "cc8a76419bf365493f4ae3e2f56a736c",
+          "c0866ef7e70c2eefa31b78824b4ce272",
+          "0009c6e8e21e1ad9b7eb6757b2560b51",
+          "68bcde0a3a70f0a5a5ad504018710393",
+          "a7dbaa478183db35a0508b3b4f14fe35",
+          "5abe17278092db27b559d01fcb24ace9",
+          "82a10ab1d1b6fd61503c35d0c94006de",
+          "4500dba75533c879cc3165a9f52adb63",
+          "d1638c9893544b0ff7449709a362554d"
+        ]
+      }
+    },
+    {
+      "timestamp": "2025-11-06T18:01:10.220620",
+      "user": "Compare transaction volumes between 2022 and 2023 for District 10",
+      "assistant": "Error generating response: Parameter validation failed:\nInvalid type for parameter modelId, value: <utils.hybrid_search.HybridSearch object at 0x000002125974F980>, type: <class 'utils.hybrid_search.HybridSearch'>, valid types: <class 'str'>",
+      "metadata": {
+        "projects_found": 20,
+        "transactions": 3,
+        "listings": 98,
+        "project_ids": [
+          "7dbb9c2382fc12a79643d58d8d0c53c4",
+          "b40c4d0f28f493452f6415d5c1b1f40e",
+          "ed13588c555a8ddcc18d1f309ecf3618",
+          "2367a7d414420a09b7913273101005eb",
+          "2e4ce50cd1144f6fe7dc548f1f892ac3",
+          "b0027df985f3ad92755aa468cf5f2e7d",
+          "b294c23662f8a291744ef39e4a9e1441",
+          "d1fb833581dcb62191682a9a55052d26",
+          "d876b87bc590e7ee56511b9544ce16b8",
+          "770ce21110013547038b7a5debfc8488",
+          "1ccdaff77b04a58259e64b79ee168846",
+          "6c3755e8410130b0ce31a05d4b5108fe",
+          "87507820e7cad4788676c77bef20db30",
+          "5f9c30622cdf7246d0acc9496bae500d",
+          "fa51f59951d972884f869a6c2706a1ac",
+          "a11932568d49b8a240e8b5a07b7b8472",
+          "b9d2dbce93e87f041fe316052db4825c",
+          "253e8b69548799e0c1ef6bf661fb8f5f",
+          "f77d4cebcaa32b5d382f3d1836a4a951",
+          "3e1bf5003335f9b81c4f3393707f2785"
+        ]
+      }
+    },
+    {
+      "timestamp": "2025-11-06T18:01:13.746216",
+      "user": "What is the most profitable project in Singapore?",
+      "assistant": "Error generating response: Parameter validation failed:\nInvalid type for parameter modelId, value: <utils.hybrid_search.HybridSearch object at 0x000002125974F980>, type: <class 'utils.hybrid_search.HybridSearch'>, valid types: <class 'str'>",
+      "metadata": {
+        "projects_found": 20,
+        "transactions": 42,
+        "listings": 0,
+        "project_ids": [
+          "d93ef70a6f9a86ee9f8e43bc1e072da1",
+          "64e361f62c54db7b4109bac19eb80226",
+          "9751e82e27ddacbf4f5191e613cf341d",
+          "e61c1598091b93a69d9c2aa48fb795a5",
+          "e170f834a733ec273515419a3a80939e",
+          "02ee45193f86214bf4d045d68f613676",
+          "10e097d573c351bdfb513f516064828f",
+          "a044fa7bdbd36a5017f2178657f0ae58",
+          "4e51db661bb72506e5187a99bf8a5239",
+          "1e0998bfe834b4230140f88b953210f2",
+          "6750138e4840a736795a780f13648c92",
+          "b796153be327713b6c4f0e9ea76cefbf",
+          "51b7c921a6b7586d3cac9f3fc22144f6",
+          "ea488a6e1d67e687c9af489d10512c26",
+          "765709c6cb0573f2459e321a72b9bda3",
+          "c969cf8d514fe6b184b9fd557b44d725",
+          "afcacf87ca2d7193f9491ea51fc79aa7",
+          "d48e9771572bd184aaba9714c92ccf7f",
+          "53c56d06fd38e9097469d0acaf15c6a4",
+          "f48655f329f8502f3b1cdc1980011353"
+        ]
+      }
+    },
+    {
+      "timestamp": "2025-11-06T18:01:22.290815",
+      "user": "What is the price premium for units directly facing Marina Bay versus those with partial or no bay views?",
+      "assistant": "Error generating response: Parameter validation failed:\nInvalid type for parameter modelId, value: <utils.hybrid_search.HybridSearch object at 0x000002125974F980>, type: <class 'utils.hybrid_search.HybridSearch'>, valid types: <class 'str'>",
+      "metadata": {
+        "projects_found": 20,
+        "transactions": 35,
+        "listings": 40,
+        "project_ids": [
+          "416451efcef3135a4a000fcbe0cbd759",
+          "abaada74b5378721f8441a3bca1a1203",
+          "ae5827dbb2a78e5418c501fbf04c3d65",
+          "8ef7c47d310e26d23fe87124a5fde810",
+          "776951f4ffff426de90004d937e9e7fc",
+          "e5655f9670f37f4e97e91a66a2fc6d19",
+          "657aecc43b875be8b51c266207ada10a",
+          "079b472e88044d2fcc16bdb3ca653a96",
+          "ce8b864f16459f7130fc9e1564f7de10",
+          "57bfa83baa6f02683bd180b8b1e150ea",
+          "87f59702bfe21211079cb8e18f2cf257",
+          "0c769eb4412385b029e370477871c714",
+          "4704a32c523a1bb0927d026315c2eb16",
+          "0fcda7fb64d63581d039ded56d8d0feb",
+          "7d3b196222008a8175eb89e1b02ec3bc",
+          "f5c4210e24d7209486672e990559ad5c",
+          "e07c2d6638377de3f660163631f3e899",
+          "50872232a375959e8875dc8ed90aeee3",
+          "e6a916bbecafdf1025da905cca7b6ae7",
+          "f527193510b5aad2bd4e556b346a10a6"
+        ]
+      }
+    },
+    {
+      "timestamp": "2025-11-06T18:01:36.051493",
+      "user": "Give me the property report of The Sail #14-03",
+      "assistant": "Error generating response: Parameter validation failed:\nInvalid type for parameter modelId, value: <utils.hybrid_search.HybridSearch object at 0x000002125974F980>, type: <class 'utils.hybrid_search.HybridSearch'>, valid types: <class 'str'>",
+      "metadata": {
+        "projects_found": 20,
+        "transactions": 35,
+        "listings": 40,
+        "project_ids": [
+          "079b472e88044d2fcc16bdb3ca653a96",
+          "0c769eb4412385b029e370477871c714",
+          "0fcda7fb64d63581d039ded56d8d0feb",
+          "416451efcef3135a4a000fcbe0cbd759",
+          "4704a32c523a1bb0927d026315c2eb16",
+          "50872232a375959e8875dc8ed90aeee3",
+          "57bfa83baa6f02683bd180b8b1e150ea",
+          "657aecc43b875be8b51c266207ada10a",
+          "776951f4ffff426de90004d937e9e7fc",
+          "7d3b196222008a8175eb89e1b02ec3bc",
+          "87f59702bfe21211079cb8e18f2cf257",
+          "8ef7c47d310e26d23fe87124a5fde810",
+          "abaada74b5378721f8441a3bca1a1203",
+          "ae5827dbb2a78e5418c501fbf04c3d65",
+          "ce8b864f16459f7130fc9e1564f7de10",
+          "e07c2d6638377de3f660163631f3e899",
+          "e5655f9670f37f4e97e91a66a2fc6d19",
+          "e6a916bbecafdf1025da905cca7b6ae7",
+          "f527193510b5aad2bd4e556b346a10a6",
+          "f5c4210e24d7209486672e990559ad5c"
+        ]
+      }
+    },
+    {
+      "timestamp": "2025-11-06T18:01:42.852693",
+      "user": "What is the TOP date of Avenue South Residence?",
+      "assistant": "Error generating response: Parameter validation failed:\nInvalid type for parameter modelId, value: <utils.hybrid_search.HybridSearch object at 0x000002125974F980>, type: <class 'utils.hybrid_search.HybridSearch'>, valid types: <class 'str'>",
+      "metadata": {
+        "projects_found": 20,
+        "transactions": 51,
+        "listings": 249,
+        "project_ids": [
+          "8d684baa593033f83c7090faa605a2cf",
+          "f33adf519b228d3eb6b1bcb21cba0518",
+          "940e6f8bfc08347b2bf3e9b6fb2660ef",
+          "58ce3062f6300547c41fe0d5e0f6f686",
+          "82a10ab1d1b6fd61503c35d0c94006de",
+          "ff7bcc6ea943291ac08f3f0622b4c505",
+          "892b6cb3afb4335fe1247eee23d9f425",
+          "c58ca1064aa8000aeffb66f59ea40fae",
+          "c0706cfbaaa87f87fb1d47c286a766a2",
+          "31cf857f61269576823dc412aecb603b",
+          "6c11d3c92f376bf85f12acd35a4540d3",
+          "1a05c8b109c6a5fc37b26f190839d02a",
+          "cc8a76419bf365493f4ae3e2f56a736c",
+          "56cf005559e53f962eda4291ff34c5f3",
+          "2206df4a299013cd28a632d17ba765b4",
+          "1ea42a435bcbf89d07ecf6a68151aa26",
+          "e96643f020b0cd3822708397b4172ffc",
+          "34428b6ec4f5ab8d52e7810650b325fb",
+          "a9cc9974045d3dc64bf994b957b6f43c",
+          "35865f526fc2ac7e6329952ab16befc4"
+        ]
+      }
+    },
+    {
+      "timestamp": "2025-11-06T18:01:46.557001",
+      "user": "Show me transactions for units above 1500 square feet in District 10",
+      "assistant": "Error generating response: Parameter validation failed:\nInvalid type for parameter modelId, value: <utils.hybrid_search.HybridSearch object at 0x000002125974F980>, type: <class 'utils.hybrid_search.HybridSearch'>, valid types: <class 'str'>",
+      "metadata": {
+        "projects_found": 5,
+        "transactions": 38,
+        "listings": 12,
+        "project_ids": [
+          "7dbb9c2382fc12a79643d58d8d0c53c4",
+          "b40c4d0f28f493452f6415d5c1b1f40e",
+          "ed13588c555a8ddcc18d1f309ecf3618",
+          "2367a7d414420a09b7913273101005eb",
+          "2e4ce50cd1144f6fe7dc548f1f892ac3"
+        ]
+      }
+    },
+    {
+      "timestamp": "2025-11-06T18:01:52.727420",
+      "user": "How many new launch condos in D09 have broken $3,000 PSF this year?",
+      "assistant": "Error generating response: Parameter validation failed:\nInvalid type for parameter modelId, value: <utils.hybrid_search.HybridSearch object at 0x000002125974F980>, type: <class 'utils.hybrid_search.HybridSearch'>, valid types: <class 'str'>",
+      "metadata": {
+        "projects_found": 5,
+        "transactions": 60,
+        "listings": 100,
+        "project_ids": [
+          "277b54b92be66789531e21ddb060888e",
+          "e96643f020b0cd3822708397b4172ffc",
+          "117cd464011348d7b5661595f84a29ed",
+          "1c1c8d86c2ebbd3402ac39e3fe0fc3e1",
+          "8393a278c44b9a69e56e481c19bacc62"
+        ]
+      }
+    },
+    {
+      "timestamp": "2025-11-06T18:02:01.830811",
+      "user": "What's the price difference between 2-bedroom and 3-bedroom units in District 10?",
+      "assistant": "Error generating response: Parameter validation failed:\nInvalid type for parameter modelId, value: <utils.hybrid_search.HybridSearch object at 0x000002125974F980>, type: <class 'utils.hybrid_search.HybridSearch'>, valid types: <class 'str'>",
+      "metadata": {
+        "projects_found": 20,
+        "transactions": 31,
+        "listings": 109,
+        "project_ids": [
+          "34428b6ec4f5ab8d52e7810650b325fb",
+          "13b4a4c2c0f5ae0ff0189ade351d2fb2",
+          "fa4f9cc5ee0fa72892f175b4721ef329",
+          "a85883fd543b3c200e0e8da9fd4f5118",
+          "f3329c483814470931d65f036db1965c",
+          "a1603fc858c0ba2428054412aff89273",
+          "f7b12e24c070830e0be245e04386078e",
+          "1a05c8b109c6a5fc37b26f190839d02a",
+          "892b6cb3afb4335fe1247eee23d9f425",
+          "411d01ba21565f779bcce1cb9985ea43",
+          "06337e72e5ac1f98ab0fe58c757eadb7",
+          "78e5aff5d7233c84380cd70ff5aec058",
+          "ccf2bc0b87b2f13f503c7f17123d3f11",
+          "c9d2d3ab4e3d6848e967820f0d1ca1ff",
+          "49ca3f89e79c5afe25de6075656ddcdf",
+          "d1638c9893544b0ff7449709a362554d",
+          "ae091f90f74dc65f02c3d63166c26c47",
+          "b65638d31df405d638c377087e707419",
+          "40c758839e78164143d21957d8b724a9",
+          "a9b57718f0e084a588a8e5991d235733"
+        ]
+      }
+    },
+    {
+      "timestamp": "2025-11-06T18:02:05.446565",
+      "user": "Give me some recent transactions in District 9",
+      "assistant": "Error generating response: Parameter validation failed:\nInvalid type for parameter modelId, value: <utils.hybrid_search.HybridSearch object at 0x000002125974F980>, type: <class 'utils.hybrid_search.HybridSearch'>, valid types: <class 'str'>",
+      "metadata": {
+        "projects_found": 5,
+        "transactions": 13,
+        "listings": 0,
+        "project_ids": [
+          "e3422379abc07fb7ab7d6d093f1861de",
+          "cc72258911dab9aee7d2249bc12fd495",
+          "2cba8bc9af93ea32282cff83f42fac21",
+          "b873698a4c166a170bdcc6714173a16c",
+          "df98099b1e7d38d259ac1dc023373768"
+        ]
+      }
+    },
+    {
+      "timestamp": "2025-11-06T18:02:09.861234",
+      "user": "Compare 3-bedroom HDB flats in Punggol versus Sengkang over the last 2 years",
+      "assistant": "Error generating response: Parameter validation failed:\nInvalid type for parameter modelId, value: <utils.hybrid_search.HybridSearch object at 0x000002125974F980>, type: <class 'utils.hybrid_search.HybridSearch'>, valid types: <class 'str'>",
+      "metadata": {
+        "projects_found": 20,
+        "transactions": 45,
+        "listings": 180,
+        "project_ids": [
+          "3c2aa21963c9989def0d83b3bdc137d6",
+          "1be981b861d2150c3cb3f8c877cc6d60",
+          "cf39cafaa5aed0229e546100e527a6bd",
+          "9395df7a5a7b95aaf100a7fbd815c65c",
+          "099c424fb3db389fc935398d21b96d36",
+          "a962a0516928ddc224ab9a77e4d2000f",
+          "1256872ce41d9e8db77d0433c956eeb6",
+          "1b50e05f654963a88b0e628e421deb4e",
+          "a1b7cb67c79bb44944bb373eda58490b",
+          "1c0d78841e9bae56bb87385cb53b264b",
+          "31c5f512cd285210b6dd107441a5c7a7",
+          "1d4e5359d9b37d581d15630019a9ee30",
+          "03b55be5df445c69394e04075a7364cc",
+          "8ca716a4c41a1413b1093c78f1639bcc",
+          "0ecbce2d809fe026a5c50795825c4c10",
+          "0af0caa54a55526a42f439d9c30174f2",
+          "0632805449cccfae1bc1893c286ca708",
+          "1c358f10c86a0ed77e12f5d71f357bfc",
+          "27c3682338ad1e32da9156200da01592",
+          "9f36e199e97c6de41cc44eef7b8afd65"
+        ]
+      }
+    },
+    {
+      "timestamp": "2025-11-06T18:02:11.191843",
+      "user": "What are the recent sale transactions for The Pinnacle @ Duxton?",
+      "assistant": "Error generating response: Parameter validation failed:\nInvalid type for parameter modelId, value: <utils.hybrid_search.HybridSearch object at 0x000002125974F980>, type: <class 'utils.hybrid_search.HybridSearch'>, valid types: <class 'str'>",
+      "metadata": {
+        "projects_found": 20,
+        "transactions": 45,
+        "listings": 180,
+        "project_ids": [
+          "03b55be5df445c69394e04075a7364cc",
+          "0632805449cccfae1bc1893c286ca708",
+          "099c424fb3db389fc935398d21b96d36",
+          "0af0caa54a55526a42f439d9c30174f2",
+          "0ecbce2d809fe026a5c50795825c4c10",
+          "1256872ce41d9e8db77d0433c956eeb6",
+          "1b50e05f654963a88b0e628e421deb4e",
+          "1be981b861d2150c3cb3f8c877cc6d60",
+          "1c0d78841e9bae56bb87385cb53b264b",
+          "1c358f10c86a0ed77e12f5d71f357bfc",
+          "1d4e5359d9b37d581d15630019a9ee30",
+          "27c3682338ad1e32da9156200da01592",
+          "31c5f512cd285210b6dd107441a5c7a7",
+          "3c2aa21963c9989def0d83b3bdc137d6",
+          "8ca716a4c41a1413b1093c78f1639bcc",
+          "9395df7a5a7b95aaf100a7fbd815c65c",
+          "9f36e199e97c6de41cc44eef7b8afd65",
+          "a1b7cb67c79bb44944bb373eda58490b",
+          "a962a0516928ddc224ab9a77e4d2000f",
+          "cf39cafaa5aed0229e546100e527a6bd"
+        ]
+      }
+    },
+    {
+      "timestamp": "2025-11-06T18:02:23.746609",
+      "user": "Show me all condo transactions in District 9 in 2024",
+      "assistant": "Error generating response: Parameter validation failed:\nInvalid type for parameter modelId, value: <utils.hybrid_search.HybridSearch object at 0x000002125974F980>, type: <class 'utils.hybrid_search.HybridSearch'>, valid types: <class 'str'>",
+      "metadata": {
+        "projects_found": 20,
+        "transactions": 108,
+        "listings": 220,
+        "project_ids": [
+          "277b54b92be66789531e21ddb060888e",
+          "e96643f020b0cd3822708397b4172ffc",
+          "117cd464011348d7b5661595f84a29ed",
+          "1c1c8d86c2ebbd3402ac39e3fe0fc3e1",
+          "8393a278c44b9a69e56e481c19bacc62",
+          "ab72d0fa6b6736758b237f0fe6eda74f",
+          "c0706cfbaaa87f87fb1d47c286a766a2",
+          "1d7a2644743b972212cfeac7b34c84db",
+          "68bcde0a3a70f0a5a5ad504018710393",
+          "96720177efe000d82b08730737d68743",
+          "3241e3cb92a40235b7cd3acc5e19d46d",
+          "e759e49b955f3b030e0685c495f648f4",
+          "2d125b51ddb3637bf6d61c309ee357a5",
+          "100bb456a8abf858d93f8f4aac825d31",
+          "7aa65398ac704b23f2374ca9c819632d",
+          "81b31bc00293952901633fa68e227bbd",
+          "6f5b6bff6ec198de9faadb826a5fb6f0",
+          "dabb0523c28c507495010d5a2369a52b",
+          "1a3ba634572a92b32c52626ca077644e",
+          "8cb7569f12a124a19421825dfb076eae"
+        ]
+      }
+    },
+    {
+      "timestamp": "2025-11-06T18:02:32.241148",
+      "user": "What is the rental yield for condos in District 10?",
+      "assistant": "Error generating response: Parameter validation failed:\nInvalid type for parameter modelId, value: <utils.hybrid_search.HybridSearch object at 0x000002125974F980>, type: <class 'utils.hybrid_search.HybridSearch'>, valid types: <class 'str'>",
+      "metadata": {
+        "projects_found": 5,
+        "transactions": 15,
+        "listings": 75,
+        "project_ids": [
+          "34428b6ec4f5ab8d52e7810650b325fb",
+          "13b4a4c2c0f5ae0ff0189ade351d2fb2",
+          "fa4f9cc5ee0fa72892f175b4721ef329",
+          "a85883fd543b3c200e0e8da9fd4f5118",
+          "f3329c483814470931d65f036db1965c"
+        ]
+      }
+    },
+    {
+      "timestamp": "2025-11-06T18:02:44.901063",
+      "user": "What is the average PSF for 2-bedroom units in Marina Bay area?",
+      "assistant": "Error generating response: Parameter validation failed:\nInvalid type for parameter modelId, value: <utils.hybrid_search.HybridSearch object at 0x000002125974F980>, type: <class 'utils.hybrid_search.HybridSearch'>, valid types: <class 'str'>",
+      "metadata": {
+        "projects_found": 20,
+        "transactions": 54,
+        "listings": 46,
+        "project_ids": [
+          "416451efcef3135a4a000fcbe0cbd759",
+          "abaada74b5378721f8441a3bca1a1203",
+          "ae5827dbb2a78e5418c501fbf04c3d65",
+          "be7205cfa7830315dc90133850de73d8",
+          "4b2c96c6235691445a5ebcffc7d1fc1a",
+          "766187321db9fe52a9e2430daee14d34",
+          "b0beb592c3b1ab93d52f5797f743c9dc",
+          "ce8b864f16459f7130fc9e1564f7de10",
+          "7d3b196222008a8175eb89e1b02ec3bc",
+          "776951f4ffff426de90004d937e9e7fc",
+          "9d627f65b90b95e707854136d967cf6b",
+          "8ef7c47d310e26d23fe87124a5fde810",
+          "09d792b42a1d3fdc238af9338cf2e6fe",
+          "a182ddf70fc28732be720bb40bbe90d1",
+          "e07c2d6638377de3f660163631f3e899",
+          "2dfd78f3223285298d4d1a4dd7ed8736",
+          "817af54fdc439cc8255c7104df7032c8",
+          "657aecc43b875be8b51c266207ada10a",
+          "7be613ec85e3954424d36f5d0852fdbb",
+          "806af541ac8f751425cf919f222fdf5e"
+        ]
+      }
+    },
+    {
+      "timestamp": "2025-11-06T18:02:48.675088",
+      "user": "How have HDB prices in Tampines changed over the last year?",
+      "assistant": "Error generating response: Parameter validation failed:\nInvalid type for parameter modelId, value: <utils.hybrid_search.HybridSearch object at 0x000002125974F980>, type: <class 'utils.hybrid_search.HybridSearch'>, valid types: <class 'str'>",
+      "metadata": {
+        "projects_found": 5,
+        "transactions": 60,
+        "listings": 12,
+        "project_ids": [
+          "8c656070ebf2a846295de32b27674c65",
+          "9b67cc58747cba331df2446ad8ff1018",
+          "806084f71bfd2a6274b6b767f6c00a60",
+          "22dd5cc5b12e935fdf5c763918abab04",
+          "30427106333ddd9eb7c3ab2560d8aeed"
+        ]
+      }
+    },
+    {
+      "timestamp": "2025-11-06T18:02:59.227532",
+      "user": "Give me transaction details for Reflections at Keppel Bay",
+      "assistant": "Error generating response: Parameter validation failed:\nInvalid type for parameter modelId, value: <utils.hybrid_search.HybridSearch object at 0x000002125974F980>, type: <class 'utils.hybrid_search.HybridSearch'>, valid types: <class 'str'>",
+      "metadata": {
+        "projects_found": 5,
+        "transactions": 30,
+        "listings": 60,
+        "project_ids": [
+          "50872232a375959e8875dc8ed90aeee3",
+          "1a412f635849ec841ecfe2ca38b9b842",
+          "079b472e88044d2fcc16bdb3ca653a96",
+          "657aecc43b875be8b51c266207ada10a",
+          "b840bae9cf7840c642a9d6460f9bcbc4"
+        ]
+      }
+    },
+    {
+      "timestamp": "2025-11-06T18:03:03.597008",
+      "user": "Compare rental prices between District 9 and District 10 condos",
+      "assistant": "Error generating response: Parameter validation failed:\nInvalid type for parameter modelId, value: <utils.hybrid_search.HybridSearch object at 0x000002125974F980>, type: <class 'utils.hybrid_search.HybridSearch'>, valid types: <class 'str'>",
+      "metadata": {
+        "projects_found": 20,
+        "transactions": 29,
+        "listings": 120,
+        "project_ids": [
+          "34428b6ec4f5ab8d52e7810650b325fb",
+          "13b4a4c2c0f5ae0ff0189ade351d2fb2",
+          "fa4f9cc5ee0fa72892f175b4721ef329",
+          "a85883fd543b3c200e0e8da9fd4f5118",
+          "f3329c483814470931d65f036db1965c",
+          "a1603fc858c0ba2428054412aff89273",
+          "f7b12e24c070830e0be245e04386078e",
+          "1a05c8b109c6a5fc37b26f190839d02a",
+          "892b6cb3afb4335fe1247eee23d9f425",
+          "411d01ba21565f779bcce1cb9985ea43",
+          "277b54b92be66789531e21ddb060888e",
+          "e96643f020b0cd3822708397b4172ffc",
+          "117cd464011348d7b5661595f84a29ed",
+          "1c1c8d86c2ebbd3402ac39e3fe0fc3e1",
+          "8393a278c44b9a69e56e481c19bacc62",
+          "ab72d0fa6b6736758b237f0fe6eda74f",
+          "c0706cfbaaa87f87fb1d47c286a766a2",
+          "1d7a2644743b972212cfeac7b34c84db",
+          "68bcde0a3a70f0a5a5ad504018710393",
+          "96720177efe000d82b08730737d68743"
+        ]
+      }
+    },
+    {
+      "timestamp": "2025-11-06T18:03:08.210457",
+      "user": "What are the most expensive HDB transactions in Bishan?",
+      "assistant": "Error generating response: Parameter validation failed:\nInvalid type for parameter modelId, value: <utils.hybrid_search.HybridSearch object at 0x000002125974F980>, type: <class 'utils.hybrid_search.HybridSearch'>, valid types: <class 'str'>",
+      "metadata": {
+        "projects_found": 20,
+        "transactions": 41,
+        "listings": 223,
+        "project_ids": [
+          "290a7cb40f339de15b46a73b23ad7b1a",
+          "190938d14d87b748df10e784561496ac",
+          "2135f41be6550287f652d7463e282939",
+          "d454966111de2e5fb482bb4e54e5a175",
+          "45dd86a1fa353ba64528c0a31c23b196",
+          "844f5ff2db41636f04fc2853aade4715",
+          "874be708e2f804627ddcd6663f0685cf",
+          "a4fd1c5fee3ec806b098251fe4ebb600",
+          "efcae476962e310d52d6c9275b7ca73a",
+          "5a96176f8638b6991df3aa5b77fbb6aa",
+          "346664770f179713d91e03e25703fa57",
+          "99725d8e0a20615bbfd4c3e4f515834a",
+          "2a73dfcc4eda411c691b3928b6563225",
+          "f4169ff1a2cedae9660ae086773c79b1",
+          "d94a6393b057800924ccced0b2b29431",
+          "b7d468d1ea5e766c5c6602e9d9781827",
+          "f7a407a218ff38fda82697535cb6ec80",
+          "edb0f2dc6cfe49a1cebbf1dffe5d13bd",
+          "0a3f46c047969dc591d23cf4f4e01d90",
+          "98c16ccffda05ff0082e729eaa57863d"
+        ]
+      }
+    },
+    {
+      "timestamp": "2025-11-06T18:03:17.414207",
+      "user": "Show me condos with PSF above $2000 in the CBD area",
+      "assistant": "Error generating response: Parameter validation failed:\nInvalid type for parameter modelId, value: <utils.hybrid_search.HybridSearch object at 0x000002125974F980>, type: <class 'utils.hybrid_search.HybridSearch'>, valid types: <class 'str'>",
+      "metadata": {
+        "projects_found": 5,
+        "transactions": 19,
+        "listings": 100,
+        "project_ids": [
+          "8e57e04fcf9ed3146e898b810adba24b",
+          "940e6f8bfc08347b2bf3e9b6fb2660ef",
+          "31cf857f61269576823dc412aecb603b",
+          "58ce3062f6300547c41fe0d5e0f6f686",
+          "59a5d8fbcc8a2878a80130c0f90f6bd7"
+        ]
+      }
+    },
+    {
+      "timestamp": "2025-11-06T18:03:24.239507",
+      "user": "What is the price range for units at The Interlace?",
+      "assistant": "Error generating response: Parameter validation failed:\nInvalid type for parameter modelId, value: <utils.hybrid_search.HybridSearch object at 0x000002125974F980>, type: <class 'utils.hybrid_search.HybridSearch'>, valid types: <class 'str'>",
+      "metadata": {
+        "projects_found": 1,
+        "transactions": 15,
+        "listings": 20,
+        "project_ids": [
+          "dc1b20f2ac57e72b91d88efd0e5932ae"
+        ]
+      }
+    },
+    {
+      "timestamp": "2025-11-06T18:03:28.966004",
+      "user": "Are condo prices in Orchard area increasing or decreasing?",
+      "assistant": "Error generating response: Parameter validation failed:\nInvalid type for parameter modelId, value: <utils.hybrid_search.HybridSearch object at 0x000002125974F980>, type: <class 'utils.hybrid_search.HybridSearch'>, valid types: <class 'str'>",
+      "metadata": {
+        "projects_found": 3,
+        "transactions": 45,
+        "listings": 60,
+        "project_ids": [
+          "b563684915195e9e874bb5ae8b0afefc",
+          "f920c14c08d4ac93629f96c92832566a",
+          "0287b1ad575886c5c475196f36947315"
+        ]
+      }
+    },
+    {
+      "timestamp": "2025-11-06T18:03:34.802709",
+      "user": "List all new launch condos in Queenstown",
+      "assistant": "Error generating response: Parameter validation failed:\nInvalid type for parameter modelId, value: <utils.hybrid_search.HybridSearch object at 0x000002125974F980>, type: <class 'utils.hybrid_search.HybridSearch'>, valid types: <class 'str'>",
+      "metadata": {
+        "projects_found": 20,
+        "transactions": 45,
+        "listings": 180,
+        "project_ids": [
+          "a5681557d01d516f0ed75e711bd764a2",
+          "4084105e5e3fbb041eab9e718edbc9e1",
+          "7c5bc13546ecdde955d4bc980310591f",
+          "92e100b1ceb3483dc8140989e5c3760d",
+          "eceb6874a78105542cbe5b0a2c816ff9",
+          "1626dea824cca227f3de7d720d4b2d4f",
+          "3799f4b17828f7663d1d26844fa02e6c",
+          "c921f64b035beacc3dd08fc105e23feb",
+          "ff8b8b6c7ab9b82a9795f86e2f55af62",
+          "37704921eebd18305714e78a7f49362a",
+          "f4340d6dbf959d06550233536c7859ec",
+          "5abe17278092db27b559d01fcb24ace9",
+          "aad992ad29195f7f443b74d059d75c09",
+          "d60002b67f9222af10a042a9280ac524",
+          "12c8d960b4784615baaca1796422db77",
+          "c7b603407bce9caa46b44073a3bc8e97",
+          "64d31c3cac20463eccef5249d0eeb761",
+          "023de9b2636183a4d62555fe18cd1e5c",
+          "bed1a4b3b1c3a578d354180ffaeb2a98",
+          "ba75124289fd27e68bec0c50fc80de31"
+        ]
+      }
+    },
+    {
+      "timestamp": "2025-11-06T18:03:39.220870",
+      "user": "Compare HDB resale prices in Woodlands versus Yishun",
+      "assistant": "Error generating response: Parameter validation failed:\nInvalid type for parameter modelId, value: <utils.hybrid_search.HybridSearch object at 0x000002125974F980>, type: <class 'utils.hybrid_search.HybridSearch'>, valid types: <class 'str'>",
+      "metadata": {
+        "projects_found": 20,
+        "transactions": 15,
+        "listings": 140,
+        "project_ids": [
+          "3a0f8f7434c7babbbb9827c785912dd1",
+          "888b668edf9ae5cbd6f5de5be1d390e3",
+          "c30e7369f753aa24df18910e433b6944",
+          "f2c72c5c59242dbba0b027fad18df6fb",
+          "594f2623860756b8267a4d82d74ff375",
+          "a02b234c1963c6b0869bb315f8f3a775",
+          "152708e5657c098edaa73ae597ce42cb",
+          "05f018562e85ab8f198b740854a92525",
+          "a28467bed6b3ed1cf965bfdbc6313459",
+          "eb7f68d88f9ec419533c1dc5b0412b29",
+          "0ba8ca82d20817071dd74ce6c6572e08",
+          "ddc40ef86dfcefd254ff9dbb198d3a5a",
+          "0597a1c04e38571d167b604af4fd15fe",
+          "04419bac305f903dbfac0ca4f672d3e8",
+          "b2c86df97a7fdc3070336863b60a4617",
+          "15d7e3c4184adb345e9f8eedd072ee97",
+          "8807cea812c28218cd0fd3d06ec48e7a",
+          "4fdcb73fdfad2c5b301944491a2105b0",
+          "339f1aa61f48e5314e949105089eacbe",
+          "25faa7b0f59769cfb5952c3ad887ea3a"
+        ]
+      }
+    },
+    {
+      "timestamp": "2025-11-06T18:03:40.609328",
+      "user": "What is the transaction history for unit #05-10 at Marina Bay Suites?",
+      "assistant": "Error generating response: Parameter validation failed:\nInvalid type for parameter modelId, value: <utils.hybrid_search.HybridSearch object at 0x000002125974F980>, type: <class 'utils.hybrid_search.HybridSearch'>, valid types: <class 'str'>",
+      "metadata": {
+        "projects_found": 20,
+        "transactions": 15,
+        "listings": 140,
+        "project_ids": [
+          "04419bac305f903dbfac0ca4f672d3e8",
+          "0597a1c04e38571d167b604af4fd15fe",
+          "05f018562e85ab8f198b740854a92525",
+          "0ba8ca82d20817071dd74ce6c6572e08",
+          "152708e5657c098edaa73ae597ce42cb",
+          "15d7e3c4184adb345e9f8eedd072ee97",
+          "25faa7b0f59769cfb5952c3ad887ea3a",
+          "339f1aa61f48e5314e949105089eacbe",
+          "3a0f8f7434c7babbbb9827c785912dd1",
+          "4fdcb73fdfad2c5b301944491a2105b0",
+          "594f2623860756b8267a4d82d74ff375",
+          "8807cea812c28218cd0fd3d06ec48e7a",
+          "888b668edf9ae5cbd6f5de5be1d390e3",
+          "a02b234c1963c6b0869bb315f8f3a775",
+          "a28467bed6b3ed1cf965bfdbc6313459",
+          "b2c86df97a7fdc3070336863b60a4617",
+          "c30e7369f753aa24df18910e433b6944",
+          "ddc40ef86dfcefd254ff9dbb198d3a5a",
+          "eb7f68d88f9ec419533c1dc5b0412b29",
+          "f2c72c5c59242dbba0b027fad18df6fb"
+        ]
+      }
+    },
+    {
+      "timestamp": "2025-11-06T18:03:45.326724",
+      "user": "What is the median sale price for 4-room HDB flats in Jurong?",
+      "assistant": "Error generating response: Parameter validation failed:\nInvalid type for parameter modelId, value: <utils.hybrid_search.HybridSearch object at 0x000002125974F980>, type: <class 'utils.hybrid_search.HybridSearch'>, valid types: <class 'str'>",
+      "metadata": {
+        "projects_found": 20,
+        "transactions": 106,
+        "listings": 143,
+        "project_ids": [
+          "5752fc209d8ffdd34a2fda8d2d8ae34b",
+          "06111c31d7c7b7d69b93e9e63ecd874b",
+          "c8729d0b4d59b61a5f281fbecd6f18ad",
+          "212a48c89881f4dd3d6ce87f90b89e90",
+          "3131825a76fe105bb30075ba5e30ec0f",
+          "9a084f941a0310bbb08a40cb2998ae7b",
+          "cd72694ece73fc821240da5d14eda210",
+          "59fc74d66e84b5ee821b333ddb7b3be5",
+          "bbd32584c6d7a0813d08ea40246743e2",
+          "5cc94deb932b1f7480f06d6dbdab263f",
+          "049b9d580348d8802bc67ad91cf82a0a",
+          "dc71bfff445315ea880cc93ed65e226a",
+          "ebcb22909a8024f346b1e3f861bcd592",
+          "e94d3bc2de0a9e58d203c4cb979e8dc1",
+          "2e5d18308dd98ca96b27d09b9fe9145e",
+          "d75c25365540569b3f0723e688c2d8bc",
+          "679f82c915254bc29147ae09582b90d0",
+          "4f4aac64a75ad92f532e137e022cc714",
+          "9be163570debd02083d68772c5652118",
+          "9ccf0602700d5f5aad7df6f87ccd7306"
+        ]
+      }
+    },
+    {
+      "timestamp": "2025-11-06T18:03:49.145565",
+      "user": "Which projects in District 15 have the best rental yields?",
+      "assistant": "Error generating response: Parameter validation failed:\nInvalid type for parameter modelId, value: <utils.hybrid_search.HybridSearch object at 0x000002125974F980>, type: <class 'utils.hybrid_search.HybridSearch'>, valid types: <class 'str'>",
+      "metadata": {
+        "projects_found": 20,
+        "transactions": 147,
+        "listings": 116,
+        "project_ids": [
+          "52aa6828632f64d12e38e10057b55443",
+          "7290c608b6387912461673790866b321",
+          "935310179d99f3f1e6c0a9f2440bd0a2",
+          "a92f2edcc3dc1f8ed89e266062f1291b",
+          "aa293b4e32912585983a1403c1afc123",
+          "263a650001d8038a4ecd53984db198ac",
+          "659b96a70e35553c6c90ec974d3a9430",
+          "9a36fe9137eddce8e42d5dfc4889ae14",
+          "3a0145928561407052a234a5edd3a91a",
+          "82d4c2c0047d5c7fc13a4e32830a63d4",
+          "e3f4a79d50420f616b7d225e86f8e613",
+          "8596afed83f12982254798853635ce9c",
+          "45e47aadbbc888c2344f2d37a86d055c",
+          "8c4a3bfe1194af3ce239069858612376",
+          "f390593d55e73ea20eb3460cb5046f35",
+          "223366666f9e2e8bda4c05ff4b33c825",
+          "e1fa3e253b8aefac5b7ef26044d9f00b",
+          "8f6044ced4b38037ea0dfd85ff449a8e",
+          "6e29a8577a6d55ec66ccc22608c33b8b",
+          "2f4839fd1406970faf9ca12f7db937a7"
+        ]
+      }
+    },
+    {
+      "timestamp": "2025-11-06T18:03:54.487113",
+      "user": "Show me the price trend for executive condos in Sengkang",
+      "assistant": "Error generating response: Parameter validation failed:\nInvalid type for parameter modelId, value: <utils.hybrid_search.HybridSearch object at 0x000002125974F980>, type: <class 'utils.hybrid_search.HybridSearch'>, valid types: <class 'str'>",
+      "metadata": {
+        "projects_found": 5,
+        "transactions": 16,
+        "listings": 100,
+        "project_ids": [
+          "506e6a970cd933cea2e5873c62d29efb",
+          "5f3138a4333ed6ced12ef063bf2c9772",
+          "6e0f2f528eb0113c7b8f13a0a1d1852b",
+          "a43349f5eb78fcdd81327ef80311b7e7",
+          "63ba57687435009ead8bf3459d002aa9"
+        ]
+      }
+    },
+    {
+      "timestamp": "2025-11-06T18:04:07.360296",
+      "user": "What are the latest condo listings in Bukit Timah?",
+      "assistant": "Error generating response: Parameter validation failed:\nInvalid type for parameter modelId, value: <utils.hybrid_search.HybridSearch object at 0x000002125974F980>, type: <class 'utils.hybrid_search.HybridSearch'>, valid types: <class 'str'>",
+      "metadata": {
+        "projects_found": 5,
+        "transactions": 45,
+        "listings": 78,
+        "project_ids": [
+          "130887b15c9d48f3d832da78617e539c",
+          "582f7f1ab37d37742ee3cc71ef368c23",
+          "137bc5213cd9ef2858716a9e57381141",
+          "dcebdca7afd84c36bc54ab7f192dadcf",
+          "5a0e19a48b0edff8c61f3704b7e6e5ba"
+        ]
+      }
+    },
+    {
+      "timestamp": "2025-11-06T18:04:23.708368",
+      "user": "Compare transaction volumes for 3-bedroom versus 4-bedroom condos in 2024",
+      "assistant": "Error generating response: Parameter validation failed:\nInvalid type for parameter modelId, value: <utils.hybrid_search.HybridSearch object at 0x000002125974F980>, type: <class 'utils.hybrid_search.HybridSearch'>, valid types: <class 'str'>",
+      "metadata": {
+        "projects_found": 20,
+        "transactions": 112,
+        "listings": 206,
+        "project_ids": [
+          "027acb636f9664810e13bdc9a0f70f30",
+          "35865f526fc2ac7e6329952ab16befc4",
+          "31cf857f61269576823dc412aecb603b",
+          "9b495603cfa17b616f09a6ed79f35674",
+          "bbae64c6af6c72e03491efe49d6b080a",
+          "f2027281e4f900d19b6ea560289ad779",
+          "2d125b51ddb3637bf6d61c309ee357a5",
+          "f33adf519b228d3eb6b1bcb21cba0518",
+          "fadbd2177f090b241745c34a3e9f555c",
+          "4132e8fe68130555257c2ae9ce960d9e",
+          "62635a072ec4ded20db9433cd446ba42",
+          "11dc91522addaa114108f129bb2a3229",
+          "139e682cdb9c6652377d0de4e18f596f",
+          "e428ca15d4f54b830ae852979d3629ba",
+          "fa4f9cc5ee0fa72892f175b4721ef329",
+          "654b7e3fc608125fd0546c36211afd44",
+          "49ca3f89e79c5afe25de6075656ddcdf",
+          "ed3a9be5778a09aa0ebef8dd31c09b51",
+          "1d7a2644743b972212cfeac7b34c84db",
+          "288407d16bfc25167152053d92145f48"
+        ]
+      }
+    }
+  ]
+}

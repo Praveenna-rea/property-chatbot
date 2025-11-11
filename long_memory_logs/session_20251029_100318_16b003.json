@@ -1,0 +1,42 @@
+{
+  "session_id": "session_20251029_100318_16b003",
+  "created_at": "2025-10-29T10:03:41.987321",
+  "updated_at": "2025-10-29T10:04:22.316622",
+  "turn_count": 2,
+  "history": [
+    {
+      "timestamp": "2025-10-29T10:03:41.987321",
+      "user": "luxury condos in marina bay",
+      "assistant": "Based on the data provided, there are two luxury condominiums in the Marina Bay area:\n\n1. Marina Bay Residences\n2. Marina Bay Suites\n\nKey statistics for these luxury condos:\n\nMarina Bay Residences:\n- Average transaction price: $2,858,111 ($2,159 psf)\n- Price trend: ↑ 7.5% vs previous period\n- Most recent transaction: Unit 17-10, $5,100,000 ($2,144 psf), 15 Aug 2025\n- Highest psf transaction: Unit 30-10, $6,300,000 ($2,660 psf), 22 Nov 2024\n\nMarina Bay Suites:\n- Average transaction price: $3,979,800 ($1,992 psf)\n- Price trend: ↑ 16.1% vs previous period\n- Most recent transaction: Unit 34-03, $3,050,000 ($1,941 psf), 16 Jul 2025\n- Highest psf transaction: Unit 56-01, $6,400,000 ($2,378 psf), 10 Jul 2025\n\nBoth developments show strong price appreciation, with Marina Bay Suites experiencing a more significant increase (16.1%) compared to Marina Bay Residences (7.5%).\n\nRecent transactions in Marina Bay Residences:\n1. Unit 17-10: $5,100,000 ($2,144 psf) | 4BR | 15 Aug 2025\n2. Unit 24-05: $1,625,000 ($2,220 psf) | 1BR | 05 Aug 2025\n3. Unit 12-09: $3,561,111 ($2,177 psf) | 3BR | 28 Jul 2025\n\nRecent transactions in Marina Bay Suites:\n1. Unit 34-03: $3,050,000 ($1,941 psf) | 3BR | 16 Jul 2025\n2. Unit 16-02: $3,850,000 ($1,873 psf) | 4BR | 14 Jul 2025\n3. Unit 56-01: $6,400,000 ($2,378 psf) | 4BR | 10 Jul 2025\n\nMarina Bay Residences generally commands higher psf prices, while Marina Bay Suites offers larger unit sizes and higher overall transaction prices. Both developments are experiencing strong demand, with transactions occurring regularly throughout 2025.",
+      "metadata": {
+        "projects_found": 5,
+        "transactions": 50,
+        "listings": 30,
+        "project_ids": [
+          "ae5827dbb2a78e5418c501fbf04c3d65",
+          "416451efcef3135a4a000fcbe0cbd759",
+          "e07c2d6638377de3f660163631f3e899",
+          "f9d6890da50f8aba7f4425dc6b159871",
+          "e5655f9670f37f4e97e91a66a2fc6d19"
+        ]
+      }
+    },
+    {
+      "timestamp": "2025-10-29T10:04:08.719821",
+      "user": "give listings",
+      "assistant": "Based on the available data, I can provide information on the listings for Song Lin Building, which is the only property in our database with transaction details:\n\nSong Lin Building (Industrial, Freehold):\n- Total transactions: 4 (all commercial)\n- Average transaction price: $1,756,752 ($454 psf)\n- Price trend: ↓ 14.0% compared to the previous period\n\nSpecific transaction details:\n\n1. Unit 06-05: $2,000,000 ($594 psf) | 3 Jan 2013 | Factory\n2. Unit 06-02: $1,250,000 ($348 psf) | 25 Feb 2010 | Factory\n3. Unit 05-04: $977,010 ($290 psf) | 9 Dec 2000 | Factory\n4. Unit 06-04: $2,800,000 ($586 psf) | 8 May 1996 | Factory\n\nIt's important to note that the most recent transaction in our database is from 2013, which is quite dated. The property market has likely changed significantly since then, so these prices may not accurately reflect current market values.\n\nFor the other properties mentioned (Bedok Market Place, New Bugis Street, Fragrance Hotel - Classic, and Coliwoo Balestier 320), we don't have specific transaction data available in our current dataset.",
+      "metadata": {
+        "projects_found": 5,
+        "transactions": 4,
+        "listings": 0,
+        "project_ids": [
+          "28b8cb30b601ddd8c8b8a342ee5f70dc",
+          "c90343dff0b8b4cf18b67d35b37aaab6",
+          "160ce2b574807099d8d3f2797106648f",
+          "4260c368402afb39fa4d2250f40bd0ce",
+          "a48a6db31c505bf203ac2d577a5b7749"
+        ]
+      }
+    }
+  ]
+}

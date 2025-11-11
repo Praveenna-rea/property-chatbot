@@ -1,0 +1,23 @@
+{
+  "session_id": "session_20251028_153734_66e658",
+  "created_at": "2025-10-28T15:37:55.177781",
+  "updated_at": "2025-10-28T15:37:55.177781",
+  "turn_count": 1,
+  "history": [
+    {
+      "timestamp": "2025-10-28T15:37:55.177781",
+      "user": "condos in   orchard",
+      "assistant": "Based on the data provided, I can offer insights on condos in the Orchard area:\n\n1. Three relevant projects: Orchard Scotts, Orchard Bel Air, and 3 Orchard By-The-Park.\n\n2. Recent transaction prices (last 12 months):\n   - Orchard Scotts: $2.25M - $4.5M ($1,437 - $2,029 psf)\n   - Orchard Bel Air: $4.65M - $5.2M ($1,440 - $1,600 psf)\n   - 3 Orchard By-The-Park: $10.33M - $11.11M ($3,999 - $4,299 psf)\n\n3. Most expensive recent sale: \n   3 Orchard By-The-Park, Unit 17-01: $11,106,900 ($4,299 psf) on 01 Jul 2025\n\n4. Least expensive recent sale:\n   Orchard Scotts, Unit 02-25: $2,250,000 ($2,029 psf) on 22 Aug 2024\n\n5. Price trends:\n   - Orchard Scotts: ↑ 4.4% vs previous period\n   - Orchard Bel Air: ↑ 19.6% vs previous period\n   - 3 Orchard By-The-Park: ↓ 18.8% vs previous period\n\n6. Current listings:\n   - Orchard Scotts: 15 listings, avg asking $252,291 ($135 psf), mostly rentals\n   - Orchard Bel Air: 15 listings, avg asking $5,235,253 ($1,246 psf)\n   - 3 Orchard By-The-Park: 15 listings, avg asking $6,009,736 ($3,195 psf)\n\n7. Tenure:\n   - Orchard Scotts: Leasehold\n   - Orchard Bel Air: Leasehold\n   - 3 Orchard By-The-Park: Freehold\n\nThese projects show significant price variations, with 3 Orchard By-The-Park commanding the highest psf prices, likely due to its freehold status and prime location.",
+      "metadata": {
+        "projects_found": 3,
+        "transactions": 30,
+        "listings": 45,
+        "project_ids": [
+          "e37bd970cbe997089a903dbc028da8fb",
+          "322f0534be6dc399ddba0642a051c8ca",
+          "b563684915195e9e874bb5ae8b0afefc"
+        ]
+      }
+    }
+  ]
+}

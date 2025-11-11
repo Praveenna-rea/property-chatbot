@@ -1,0 +1,36 @@
+{
+  "session_id": "session_20251029_095339_08de74",
+  "created_at": "2025-10-29T10:00:16.231414",
+  "updated_at": "2025-10-29T10:01:59.487717",
+  "turn_count": 2,
+  "history": [
+    {
+      "timestamp": "2025-10-29T10:00:16.231414",
+      "user": "hdbs in yishun",
+      "assistant": "Based on the data provided, here's an analysis of HDB properties in Yishun:\n\n1. Number of properties: 5 HDB developments\n2. Average transaction price: $550,815\n3. Average price per square foot: $505 psf\n\nRecent transactions (last 3 months):\n\n1. Yishun Glory:\n   - Unit 02-1526: $530,000 ($456 psf) | 4-room | 2025-08-03\n   - Unit 09-1564: $450,000 ($565 psf) | 3-room | 2025-08-01\n   - Unit 09-1506: $700,000 ($533 psf) | 5-room | 2025-06-20\n\n2. Yishun Rivergreen:\n   - Unit 10-1272: $500,000 ($553 psf) | 4-room | 2025-08-11\n   - Unit 09-1192: $755,000 ($557 psf) | 5-room | 2025-07-31\n   - Unit 06-147: $437,000 ($549 psf) | 3-room | 2025-07-27\n\n3. BLK 645 Yishun Street 61:\n   - Unit 10-326: $385,000 ($559 psf) | 3-room | 2025-01-23\n\nPrice trends:\n- Yishun Glory: ↓ 14.7% vs previous period\n- BLK 618 Yishun Ring Road: ↑ 1.5% vs previous period\n- Yishun Rivergreen: ↓ 16.4% vs previous period\n- BLK 632 Yishun Street 61: ↓ 12.0% vs previous period\n- BLK 645 Yishun Street 61: ↑ 41.4% vs previous period\n\nHighest transaction: \nBLK 618 Yishun Ring Road, Unit 08-3234: $965,000 ($547 psf) | Executive | 2022-07-01\n\nLowest transaction: \nBLK 645 Yishun Street 61, Unit 02-330: $235,000 ($341 psf) | 3-room | 2020-03-03\n\nThe data shows a mixed market in Yishun, with some developments experiencing price decreases while others see increases. Executive flats tend to command higher prices, while 3-room flats are generally more affordable.",
+      "metadata": {
+        "projects_found": 5,
+        "transactions": 50,
+        "listings": 15,
+        "project_ids": [
+          "0ba8ca82d20817071dd74ce6c6572e08",
+          "ddc40ef86dfcefd254ff9dbb198d3a5a",
+          "0597a1c04e38571d167b604af4fd15fe",
+          "b2c86df97a7fdc3070336863b60a4617",
+          "8807cea812c28218cd0fd3d06ec48e7a"
+        ]
+      }
+    },
+    {
+      "timestamp": "2025-10-29T10:01:56.813662",
+      "user": "give condos",
+      "assistant": "I apologize, but there is no condominium data provided in the current database extract. The previous conversation was about HDBs in Yishun, and the current query asks for condos, but no new data has been supplied.\n\nTo provide accurate information about condominiums, I would need access to specific transaction data for condo projects. Without this data, I cannot offer any concrete details about condo prices, transactions, or trends.\n\nIf you have a specific condominium project or area in mind, please let me know, and I can request the relevant data to provide a detailed analysis.",
+      "metadata": {
+        "projects_found": 0,
+        "transactions": 0,
+        "listings": 0,
+        "project_ids": []
+      }
+    }
+  ]
+}

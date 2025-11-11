@@ -1,0 +1,12 @@
+version: '3.8'
+
+services:
+  # Test nginx only - serves maintenance page directly
+  nginx:
+    image: nginx:alpine
+    container_name: property-chatbot-nginx-test
+    ports:
+      - "8567:80"
+    volumes:
+      - ./maintenance.html:/usr/share/nginx/html/index.html:ro
+    restart: unless-stopped

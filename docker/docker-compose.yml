@@ -1,0 +1,27 @@
+version: '3.8'
+
+services:
+  # Streamlit application
+  app:
+    build:
+      context: ..
+      dockerfile: docker/Dockerfile
+    container_name: property-chatbot
+    env_file:
+      - docker.env
+    ports:
+      - "8567:8567"
+    volumes:
+      - ../aws_config.json:/app/aws_config.json:ro
+      - model_cache:/app/.cache
+    restart: unless-stopped
+    healthcheck:
+      test: ["CMD", "curl", "-f", "http://localhost:8567/_stcore/health"]
+      interval: 30s
+      timeout: 10s
+      retries: 3
+      start_period: 40s
+
+volumes:
+  model_cache:
+    driver: local
